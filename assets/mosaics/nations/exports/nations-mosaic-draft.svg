@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1800" viewBox="0 0 2400 1800" role="img" aria-labelledby="title desc">
+  <!-- DRAFT (validator-compatible relative paths) -->
+  <!-- Generated: 2026-05-29T08:37:05.498Z -->
+  <!-- Source: data/worldcup_2026_48_nations.json -->
+  <title id="title">NATIONS — 48 FIFA World Cup 2026 nations mosaic</title>
+  <desc id="desc">Subway-station ceramic tile mural. The word NATIONS dominates the centre. All 48 World Cup 2026 nation flags appear as ceramic tile medallions in two bands of 8×3 above and below the text.</desc>
+
+  <defs>
+    <pattern id="tile-grid" width="120" height="60" patternUnits="userSpaceOnUse">
+      <rect width="120" height="60" fill="#f2eee4"/>
+      <path d="M120 0H0V60" fill="none" stroke="#b7afa1" stroke-width="4"/>
+      <path d="M2 2H118V58H2Z" fill="none" stroke="#fffaf0" stroke-width="1.2" opacity=".7"/>
+    </pattern>
+    <filter id="ceramic-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#6b6255" flood-opacity=".4"/>
+    </filter>
+    <filter id="letter-relief" x="-4%" y="-8%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="5" stdDeviation="2" flood-color="#111" flood-opacity=".32"/>
+      <feDropShadow dx="0" dy="-2" stdDeviation="1" flood-color="#fff" flood-opacity=".6"/>
+    </filter>
+    <clipPath id="flag-tile">
+      <rect x="-70" y="-46" width="140" height="93" rx="4"/>
+    </clipPath>
+    <g id="flag-frame">
+      <rect x="-84" y="-56" width="168" height="112" rx="6" fill="#e8dfcf" stroke="#8e8474" stroke-width="5"/>
+      <rect x="-67" y="-43" width="134" height="87" rx="4" fill="#d5cec1" stroke="#fbf6ec" stroke-width="2"/>
+    </g>
+  </defs>
+
+  <!-- Dark station surround -->
+  <rect width="2400" height="1800" fill="#1f2426"/>
+  <!-- Ceramic wall surface -->
+  <rect x="54" y="54" width="2292" height="1692" rx="8" fill="#c9bda9"/>
+  <!-- Tile grid -->
+  <rect x="72" y="72" width="2256" height="1656" fill="url(#tile-grid)"/>
+
+  <!-- Structural grout lines -->
+  <path d="M72 540H2328M72 1270H2328M312 72V1728M2088 72V1728" stroke="#948a7b" stroke-width="9" opacity=".55" fill="none"/>
+
+  <!-- Ceramic surface texture overlays -->
+  <g opacity=".25">
+    <path d="M145 160h112m420 50h95m1030-10h138m-292 960h108m-1230 70h156" stroke="#fffaf1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M412 280h72m1090 0h88m-626 820h132m-912-700h70" stroke="#8b8172" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- NATIONS letterform -->
+  <g filter="url(#letter-relief)">
+    <text x="1200" y="1060" text-anchor="middle"
+      font-family="Arial Black, Impact, sans-serif"
+      font-size="340" font-weight="900" letter-spacing="8"
+      fill="#193f5f" stroke="#f8f3e9" stroke-width="20" paint-order="stroke fill">NATIONS</text>
+    <text x="1200" y="1060" text-anchor="middle"
+      font-family="Arial Black, Impact, sans-serif"
+      font-size="340" font-weight="900" letter-spacing="8"
+      fill="none" stroke="#0b273e" stroke-width="6">NATIONS</text>
+    <path d="M246 1082H2154" stroke="#f8f3e9" stroke-width="7" opacity=".8"/>
+    <path d="M246 740H2154" stroke="#f8f3e9" stroke-width="7" opacity=".8"/>
+  </g>
+
+  <!-- Flag tile medallions -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700"
+     text-anchor="middle" fill="#263136" filter="url(#ceramic-shadow)">
+
+    <!-- Top band: nations 1–24, 8 columns × 3 rows -->
+    <g transform="translate(150 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/algeria.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">ALG</text>
+    </g>
+    <g transform="translate(450 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/argentina.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">ARG</text>
+    </g>
+    <g transform="translate(750 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/australia.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">AUS</text>
+    </g>
+    <g transform="translate(1050 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/austria.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">AUT</text>
+    </g>
+    <g transform="translate(1350 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/belgium.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">BEL</text>
+    </g>
+    <g transform="translate(1650 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/bosnia-and-herzegovina.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">BIH</text>
+    </g>
+    <g transform="translate(1950 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/brazil.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">BRA</text>
+    </g>
+    <g transform="translate(2250 200)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/cabo-verde.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">CPV</text>
+    </g>
+    <g transform="translate(150 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/canada.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">CAN</text>
+    </g>
+    <g transform="translate(450 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/colombia.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">COL</text>
+    </g>
+    <g transform="translate(750 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/congo-dr.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">COD</text>
+    </g>
+    <g transform="translate(1050 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/croatia.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">CRO</text>
+    </g>
+    <g transform="translate(1350 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/curacao.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">CUW</text>
+    </g>
+    <g transform="translate(1650 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/czechia.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">CZE</text>
+    </g>
+    <g transform="translate(1950 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/cote-divoire.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">CIV</text>
+    </g>
+    <g transform="translate(2250 320)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/ecuador.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">ECU</text>
+    </g>
+    <g transform="translate(150 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/egypt.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">EGY</text>
+    </g>
+    <g transform="translate(450 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/england.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">ENG</text>
+    </g>
+    <g transform="translate(750 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/france.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">FRA</text>
+    </g>
+    <g transform="translate(1050 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/germany.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">GER</text>
+    </g>
+    <g transform="translate(1350 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/ghana.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">GHA</text>
+    </g>
+    <g transform="translate(1650 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/haiti.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">HAI</text>
+    </g>
+    <g transform="translate(1950 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/ir-iran.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">IRN</text>
+    </g>
+    <g transform="translate(2250 440)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/iraq.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">IRQ</text>
+    </g>
+
+    <!-- Bottom band: nations 25–48, 8 columns × 3 rows -->
+    <g transform="translate(150 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/japan.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">JPN</text>
+    </g>
+    <g transform="translate(450 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/jordan.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">JOR</text>
+    </g>
+    <g transform="translate(750 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/korea-republic.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">KOR</text>
+    </g>
+    <g transform="translate(1050 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/mexico.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">MEX</text>
+    </g>
+    <g transform="translate(1350 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/morocco.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">MAR</text>
+    </g>
+    <g transform="translate(1650 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/netherlands.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">NED</text>
+    </g>
+    <g transform="translate(1950 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/new-zealand.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">NZL</text>
+    </g>
+    <g transform="translate(2250 1360)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/norway.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">NOR</text>
+    </g>
+    <g transform="translate(150 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/panama.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">PAN</text>
+    </g>
+    <g transform="translate(450 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/paraguay.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">PAR</text>
+    </g>
+    <g transform="translate(750 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/portugal.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">POR</text>
+    </g>
+    <g transform="translate(1050 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/qatar.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">QAT</text>
+    </g>
+    <g transform="translate(1350 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/saudi-arabia.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">KSA</text>
+    </g>
+    <g transform="translate(1650 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/scotland.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">SCO</text>
+    </g>
+    <g transform="translate(1950 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/senegal.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">SEN</text>
+    </g>
+    <g transform="translate(2250 1480)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/south-africa.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">RSA</text>
+    </g>
+    <g transform="translate(150 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/spain.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">ESP</text>
+    </g>
+    <g transform="translate(450 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/sweden.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">SWE</text>
+    </g>
+    <g transform="translate(750 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/switzerland.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">SUI</text>
+    </g>
+    <g transform="translate(1050 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/tunisia.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">TUN</text>
+    </g>
+    <g transform="translate(1350 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/turkiye.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">TUR</text>
+    </g>
+    <g transform="translate(1650 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/united-states.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">USA</text>
+    </g>
+    <g transform="translate(1950 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/uruguay.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">URU</text>
+    </g>
+    <g transform="translate(2250 1600)">
+      <use href="#flag-frame"/>
+      <image href="../../../flags/normalized/uzbekistan.svg" x="-70" y="-46" width="140" height="93" preserveAspectRatio="xMidYMid meet" clip-path="url(#flag-tile)"/>
+      <text y="68">UZB</text>
+    </g>
+
+  </g>
+
+  <!-- Outer wall border -->
+  <g opacity=".7">
+    <rect x="72" y="72" width="2256" height="1656" fill="none" stroke="#786f62" stroke-width="12"/>
+    <rect x="96" y="96" width="2208" height="1608" fill="none" stroke="#fff8eb" stroke-width="3"/>
+  </g>
+
+</svg>

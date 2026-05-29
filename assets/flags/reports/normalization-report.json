@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-05-29T01:47:15.805Z",
+  "normalized_canvas": {
+    "width": 300,
+    "height": 200,
+    "viewBox": "0 0 300 200",
+    "preserve_aspect_ratio": "xMidYMid meet"
+  },
+  "normalized": [
+    {
+      "name": "Algeria",
+      "slug": "algeria",
+      "source_asset": "assets/flags/source/algeria.svg",
+      "normalized_asset": "assets/flags/normalized/algeria.svg"
+    },
+    {
+      "name": "Argentina",
+      "slug": "argentina",
+      "source_asset": "assets/flags/source/argentina.svg",
+      "normalized_asset": "assets/flags/normalized/argentina.svg"
+    },
+    {
+      "name": "Australia",
+      "slug": "australia",
+      "source_asset": "assets/flags/source/australia.svg",
+      "normalized_asset": "assets/flags/normalized/australia.svg"
+    },
+    {
+      "name": "Austria",
+      "slug": "austria",
+      "source_asset": "assets/flags/source/austria.svg",
+      "normalized_asset": "assets/flags/normalized/austria.svg"
+    },
+    {
+      "name": "Belgium",
+      "slug": "belgium",
+      "source_asset": "assets/flags/source/belgium.svg",
+      "normalized_asset": "assets/flags/normalized/belgium.svg"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "slug": "bosnia-and-herzegovina",
+      "source_asset": "assets/flags/source/bosnia-and-herzegovina.svg",
+      "normalized_asset": "assets/flags/normalized/bosnia-and-herzegovina.svg"
+    },
+    {
+      "name": "Brazil",
+      "slug": "brazil",
+      "source_asset": "assets/flags/source/brazil.svg",
+      "normalized_asset": "assets/flags/normalized/brazil.svg"
+    },
+    {
+      "name": "Cabo Verde",
+      "slug": "cabo-verde",
+      "source_asset": "assets/flags/source/cabo-verde.svg",
+      "normalized_asset": "assets/flags/normalized/cabo-verde.svg"
+    },
+    {
+      "name": "Canada",
+      "slug": "canada",
+      "source_asset": "assets/flags/source/canada.svg",
+      "normalized_asset": "assets/flags/normalized/canada.svg"
+    },
+    {
+      "name": "Colombia",
+      "slug": "colombia",
+      "source_asset": "assets/flags/source/colombia.svg",
+      "normalized_asset": "assets/flags/normalized/colombia.svg"
+    },
+    {
+      "name": "Congo DR",
+      "slug": "congo-dr",
+      "source_asset": "assets/flags/source/congo-dr.svg",
+      "normalized_asset": "assets/flags/normalized/congo-dr.svg"
+    },
+    {
+      "name": "Croatia",
+      "slug": "croatia",
+      "source_asset": "assets/flags/source/croatia.svg",
+      "normalized_asset": "assets/flags/normalized/croatia.svg"
+    },
+    {
+      "name": "Curacao",
+      "slug": "curacao",
+      "source_asset": "assets/flags/source/curacao.svg",
+      "normalized_asset": "assets/flags/normalized/curacao.svg"
+    },
+    {
+      "name": "Czechia",
+      "slug": "czechia",
+      "source_asset": "assets/flags/source/czechia.svg",
+      "normalized_asset": "assets/flags/normalized/czechia.svg"
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "slug": "cote-divoire",
+      "source_asset": "assets/flags/source/cote-divoire.svg",
+      "normalized_asset": "assets/flags/normalized/cote-divoire.svg"
+    },
+    {
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "source_asset": "assets/flags/source/ecuador.svg",
+      "normalized_asset": "assets/flags/normalized/ecuador.svg"
+    },
+    {
+      "name": "Egypt",
+      "slug": "egypt",
+      "source_asset": "assets/flags/source/egypt.svg",
+      "normalized_asset": "assets/flags/normalized/egypt.svg"
+    },
+    {
+      "name": "England",
+      "slug": "england",
+      "source_asset": "assets/flags/source/england.svg",
+      "normalized_asset": "assets/flags/normalized/england.svg"
+    },
+    {
+      "name": "France",
+      "slug": "france",
+      "source_asset": "assets/flags/source/france.svg",
+      "normalized_asset": "assets/flags/normalized/france.svg"
+    },
+    {
+      "name": "Germany",
+      "slug": "germany",
+      "source_asset": "assets/flags/source/germany.svg",
+      "normalized_asset": "assets/flags/normalized/germany.svg"
+    },
+    {
+      "name": "Ghana",
+      "slug": "ghana",
+      "source_asset": "assets/flags/source/ghana.svg",
+      "normalized_asset": "assets/flags/normalized/ghana.svg"
+    },
+    {
+      "name": "Haiti",
+      "slug": "haiti",
+      "source_asset": "assets/flags/source/haiti.svg",
+      "normalized_asset": "assets/flags/normalized/haiti.svg"
+    },
+    {
+      "name": "IR Iran",
+      "slug": "ir-iran",
+      "source_asset": "assets/flags/source/ir-iran.svg",
+      "normalized_asset": "assets/flags/normalized/ir-iran.svg"
+    },
+    {
+      "name": "Iraq",
+      "slug": "iraq",
+      "source_asset": "assets/flags/source/iraq.svg",
+      "normalized_asset": "assets/flags/normalized/iraq.svg"
+    },
+    {
+      "name": "Japan",
+      "slug": "japan",
+      "source_asset": "assets/flags/source/japan.svg",
+      "normalized_asset": "assets/flags/normalized/japan.svg"
+    },
+    {
+      "name": "Jordan",
+      "slug": "jordan",
+      "source_asset": "assets/flags/source/jordan.svg",
+      "normalized_asset": "assets/flags/normalized/jordan.svg"
+    },
+    {
+      "name": "Korea Republic",
+      "slug": "korea-republic",
+      "source_asset": "assets/flags/source/korea-republic.svg",
+      "normalized_asset": "assets/flags/normalized/korea-republic.svg"
+    },
+    {
+      "name": "Mexico",
+      "slug": "mexico",
+      "source_asset": "assets/flags/source/mexico.svg",
+      "normalized_asset": "assets/flags/normalized/mexico.svg"
+    },
+    {
+      "name": "Morocco",
+      "slug": "morocco",
+      "source_asset": "assets/flags/source/morocco.svg",
+      "normalized_asset": "assets/flags/normalized/morocco.svg"
+    },
+    {
+      "name": "Netherlands",
+      "slug": "netherlands",
+      "source_asset": "assets/flags/source/netherlands.svg",
+      "normalized_asset": "assets/flags/normalized/netherlands.svg"
+    },
+    {
+      "name": "New Zealand",
+      "slug": "new-zealand",
+      "source_asset": "assets/flags/source/new-zealand.svg",
+      "normalized_asset": "assets/flags/normalized/new-zealand.svg"
+    },
+    {
+      "name": "Norway",
+      "slug": "norway",
+      "source_asset": "assets/flags/source/norway.svg",
+      "normalized_asset": "assets/flags/normalized/norway.svg"
+    },
+    {
+      "name": "Panama",
+      "slug": "panama",
+      "source_asset": "assets/flags/source/panama.svg",
+      "normalized_asset": "assets/flags/normalized/panama.svg"
+    },
+    {
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "source_asset": "assets/flags/source/paraguay.svg",
+      "normalized_asset": "assets/flags/normalized/paraguay.svg"
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugal",
+      "source_asset": "assets/flags/source/portugal.svg",
+      "normalized_asset": "assets/flags/normalized/portugal.svg"
+    },
+    {
+      "name": "Qatar",
+      "slug": "qatar",
+      "source_asset": "assets/flags/source/qatar.svg",
+      "normalized_asset": "assets/flags/normalized/qatar.svg"
+    },
+    {
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "source_asset": "assets/flags/source/saudi-arabia.svg",
+      "normalized_asset": "assets/flags/normalized/saudi-arabia.svg"
+    },
+    {
+      "name": "Scotland",
+      "slug": "scotland",
+      "source_asset": "assets/flags/source/scotland.svg",
+      "normalized_asset": "assets/flags/normalized/scotland.svg"
+    },
+    {
+      "name": "Senegal",
+      "slug": "senegal",
+      "source_asset": "assets/flags/source/senegal.svg",
+      "normalized_asset": "assets/flags/normalized/senegal.svg"
+    },
+    {
+      "name": "South Africa",
+      "slug": "south-africa",
+      "source_asset": "assets/flags/source/south-africa.svg",
+      "normalized_asset": "assets/flags/normalized/south-africa.svg"
+    },
+    {
+      "name": "Spain",
+      "slug": "spain",
+      "source_asset": "assets/flags/source/spain.svg",
+      "normalized_asset": "assets/flags/normalized/spain.svg"
+    },
+    {
+      "name": "Sweden",
+      "slug": "sweden",
+      "source_asset": "assets/flags/source/sweden.svg",
+      "normalized_asset": "assets/flags/normalized/sweden.svg"
+    },
+    {
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "source_asset": "assets/flags/source/switzerland.svg",
+      "normalized_asset": "assets/flags/normalized/switzerland.svg"
+    },
+    {
+      "name": "Tunisia",
+      "slug": "tunisia",
+      "source_asset": "assets/flags/source/tunisia.svg",
+      "normalized_asset": "assets/flags/normalized/tunisia.svg"
+    },
+    {
+      "name": "Turkiye",
+      "slug": "turkiye",
+      "source_asset": "assets/flags/source/turkiye.svg",
+      "normalized_asset": "assets/flags/normalized/turkiye.svg"
+    },
+    {
+      "name": "United States",
+      "slug": "united-states",
+      "source_asset": "assets/flags/source/united-states.svg",
+      "normalized_asset": "assets/flags/normalized/united-states.svg"
+    },
+    {
+      "name": "Uruguay",
+      "slug": "uruguay",
+      "source_asset": "assets/flags/source/uruguay.svg",
+      "normalized_asset": "assets/flags/normalized/uruguay.svg"
+    },
+    {
+      "name": "Uzbekistan",
+      "slug": "uzbekistan",
+      "source_asset": "assets/flags/source/uzbekistan.svg",
+      "normalized_asset": "assets/flags/normalized/uzbekistan.svg"
+    }
+  ],
+  "failed": []
+}

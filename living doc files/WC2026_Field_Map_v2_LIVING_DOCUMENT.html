@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Cup 2026 · Field Map & Event Log · Game So Global</title>
+<style>
+  :root{
+    --black:#0A0A0A;
+    --paper:#FFFFFF;
+    --cream:#F5F4F0;
+    --rule:#D6D6D6;
+    --ink2:#4A4A48;
+    /* Official MTA line colors */
+    --red:#EE352E;       /* 1 2 3 */
+    --green:#00933C;     /* 4 5 6 */
+    --purple:#B933AD;    /* 7 */
+    --blue:#0039A6;      /* A C E */
+    --orange:#FF6319;    /* B D F M */
+    --ltgreen:#6CBE45;   /* G */
+    --brown:#996633;     /* J Z */
+    --grey:#A7A9AC;      /* L */
+    --yellow:#FCCC0A;    /* N Q R W */
+    --dgrey:#808183;     /* S / regional */
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+  html,body{background:var(--cream);}
+  body{
+    font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    color:var(--black);
+    line-height:1.4;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:90px;
+  }
+  /* ============ STATION SIGN HEADER ============ */
+  .marquee{
+    background:var(--black);
+    color:#fff;
+    padding:18px 20px 16px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    border-bottom:6px solid var(--yellow);
+  }
+  .marquee-left{display:flex;flex-direction:column;gap:2px;}
+  .marquee h1{
+    font-size:clamp(20px,4.6vw,30px);
+    font-weight:700;letter-spacing:-0.5px;line-height:1.02;text-transform:uppercase;
+  }
+  .marquee .sub{
+    font-size:11px;letter-spacing:1.5px;color:#C9C9C9;text-transform:uppercase;font-weight:500;margin-top:4px;
+  }
+  .bullets{display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+  .bul{
+    width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+    font-weight:700;font-size:15px;color:#fff;flex:none;
+  }
+  .bul.y{color:#000;}
+  .bul.l{color:#000;}
+  /* ============ COUNTDOWN STRIP ============ */
+  .strip{
+    background:var(--paper);border-bottom:1px solid var(--rule);
+    display:flex;flex-wrap:wrap;align-items:stretch;
+  }
+  .stat{
+    flex:1;min-width:90px;padding:12px 14px;border-right:1px solid var(--rule);
+  }
+  .stat:last-child{border-right:none;}
+  .stat .n{font-size:23px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;}
+  .stat .k{font-size:9.5px;letter-spacing:1px;color:var(--ink2);text-transform:uppercase;margin-top:5px;font-weight:600;}
+  /* ============ CONTROL BAR ============ */
+  .controls{
+    position:sticky;top:0;z-index:30;background:var(--cream);
+    border-bottom:2px solid var(--black);padding:10px 14px;
+    display:flex;gap:10px;align-items:center;flex-wrap:wrap;
+  }
+  .toggle{display:flex;border:2px solid var(--black);border-radius:0;overflow:hidden;flex:none;}
+  .toggle button{
+    background:var(--paper);border:none;font-family:inherit;font-weight:700;
+    font-size:12px;letter-spacing:0.8px;text-transform:uppercase;padding:9px 16px;cursor:pointer;color:var(--black);
+  }
+  .toggle button.on{background:var(--black);color:#fff;}
+  .search{
+    flex:1;min-width:160px;border:1.5px solid var(--rule);background:var(--paper);
+    padding:9px 12px;font-family:inherit;font-size:14px;border-radius:0;
+  }
+  .search:focus{outline:none;border-color:var(--black);}
+  .btn-add{
+    background:var(--purple);color:#fff;border:none;font-family:inherit;font-weight:700;
+    font-size:12px;letter-spacing:0.8px;text-transform:uppercase;padding:10px 16px;cursor:pointer;flex:none;
+  }
+  .btn-add:hover{filter:brightness(1.08);}
+  /* ============ FILTER CHIPS ============ */
+  .filters{padding:12px 14px 4px;display:flex;flex-direction:column;gap:9px;}
+  .frow{display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+  .flabel{font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--ink2);font-weight:700;width:100%;margin-bottom:1px;}
+  .chip{
+    border:1.5px solid var(--rule);background:var(--paper);font-family:inherit;font-size:12px;font-weight:600;
+    padding:5px 11px;cursor:pointer;border-radius:0;color:var(--black);white-space:nowrap;
+  }
+  .chip.on{background:var(--black);color:#fff;border-color:var(--black);}
+  .chip.line{padding-left:8px;display:inline-flex;align-items:center;gap:6px;}
+  .chip .dot{width:16px;height:16px;border-radius:50%;display:inline-grid;place-items:center;font-size:10px;font-weight:700;color:#fff;}
+  /* ============ MAP (STRIP-MAP) VIEW ============ */
+  .wrap{padding:14px;max-width:1100px;margin:0 auto;}
+  .line-card{background:var(--paper);border:1px solid var(--rule);margin-bottom:16px;overflow:hidden;}
+  .line-head{display:flex;align-items:center;gap:11px;padding:12px 14px;border-bottom:2px solid var(--black);}
+  .line-head .lbul{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:17px;color:#fff;flex:none;}
+  .line-head .lname{font-weight:700;font-size:14px;letter-spacing:0.3px;text-transform:uppercase;}
+  .line-head .lcount{margin-left:auto;font-size:11px;color:var(--ink2);font-weight:600;letter-spacing:0.5px;}
+  /* the track */
+  .track{position:relative;padding:6px 0;}
+  .station{
+    position:relative;display:flex;gap:13px;padding:13px 16px 13px 14px;cursor:pointer;
+    border-bottom:1px solid var(--cream);
+  }
+  .station:last-child{border-bottom:none;}
+  .station:hover{background:var(--cream);}
+  .stwrap{position:relative;display:flex;flex-direction:column;align-items:center;flex:none;width:24px;}
+  .stline{position:absolute;top:0;bottom:0;width:6px;border-radius:3px;left:50%;transform:translateX(-50%);opacity:0.9;}
+  .station:first-child .stline{top:14px;}
+  .station:last-child .stline{bottom:calc(100% - 14px);}
+  .stdot{
+    position:relative;z-index:2;width:15px;height:15px;border-radius:50%;background:#fff;
+    border:3px solid var(--black);margin-top:6px;flex:none;
+  }
+  .stbody{flex:1;min-width:0;}
+  .stname{font-weight:700;font-size:15px;line-height:1.15;}
+  .stmeta{font-size:12px;color:var(--ink2);margin-top:3px;}
+  .stnabe{font-size:11px;color:var(--ink2);text-transform:uppercase;letter-spacing:0.5px;font-weight:600;}
+  .pills{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px;}
+  .pill{font-size:10px;font-weight:700;letter-spacing:0.4px;text-transform:uppercase;padding:2px 7px;border-radius:0;border:1px solid var(--rule);color:var(--ink2);background:var(--cream);}
+  .pill.type{color:#fff;border:none;}
+  .pill.flag{background:var(--paper);border:1px solid var(--black);color:var(--black);}
+  .pill.status-tracking{background:#FFF4D6;border-color:#E0B400;color:#8A6A00;}
+  .pill.status-rumored{background:#F0F0F0;border-color:var(--grey);color:var(--ink2);}
+  .stdate{font-size:11px;font-weight:700;color:var(--black);background:var(--yellow);padding:1px 7px;display:inline-block;margin-top:6px;letter-spacing:0.3px;}
+  /* ============ LOG (TABLE) VIEW ============ */
+  .logwrap{padding:14px;max-width:1200px;margin:0 auto;}
+  .logtable{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--rule);font-size:13px;}
+  .logtable thead th{
+    background:var(--black);color:#fff;text-align:left;padding:10px 11px;font-size:10px;letter-spacing:1px;text-transform:uppercase;
+    cursor:pointer;white-space:nowrap;position:sticky;top:54px;
+  }
+  .logtable thead th:hover{background:#222;}
+  .logtable thead th .ar{opacity:0.5;font-size:9px;margin-left:3px;}
+  .logtable td{padding:10px 11px;border-bottom:1px solid var(--rule);vertical-align:top;}
+  .logtable tr:hover td{background:var(--cream);}
+  .logtable .ev{font-weight:700;}
+  .logtable .lines-cell{display:flex;gap:3px;flex-wrap:wrap;}
+  .mini{width:19px;height:19px;border-radius:50%;display:inline-grid;place-items:center;font-size:11px;font-weight:700;color:#fff;flex:none;}
+  .mini.y,.mini.l{color:#000;}
+  .empty{padding:50px 20px;text-align:center;color:var(--ink2);}
+  .empty .big{font-size:17px;font-weight:700;color:var(--black);margin-bottom:6px;}
+  /* ============ MODAL FORM ============ */
+  .scrim{position:fixed;inset:0;background:rgba(10,10,10,0.55);z-index:90;display:none;align-items:flex-start;justify-content:center;padding:20px;overflow-y:auto;}
+  .scrim.show{display:flex;}
+  .modal{background:var(--paper);max-width:520px;width:100%;margin-top:30px;border-top:6px solid var(--purple);}
+  .modal-head{background:var(--black);color:#fff;padding:15px 18px;display:flex;justify-content:space-between;align-items:center;}
+  .modal-head h2{font-size:15px;text-transform:uppercase;letter-spacing:0.8px;}
+  .modal-head .x{background:none;border:none;color:#fff;font-size:24px;cursor:pointer;line-height:1;}
+  .form{padding:18px;}
+  .fld{margin-bottom:14px;}
+  .fld label{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:700;color:var(--ink2);margin-bottom:5px;}
+  .fld input,.fld select,.fld textarea{
+    width:100%;border:1.5px solid var(--rule);background:var(--paper);padding:9px 11px;font-family:inherit;font-size:14px;border-radius:0;
+  }
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--black);}
+  .fld .hint{font-size:11px;color:var(--ink2);margin-top:4px;}
+  .linepick{display:flex;flex-wrap:wrap;gap:6px;}
+  .linepick .lp{width:32px;height:32px;border-radius:50%;border:2px solid var(--rule);background:var(--paper);cursor:pointer;font-weight:700;font-size:14px;display:grid;place-items:center;color:var(--ink2);}
+  .linepick .lp.sel{border-color:var(--black);color:#fff;}
+  .form-actions{display:flex;gap:10px;margin-top:6px;}
+  .form-actions button{flex:1;font-family:inherit;font-weight:700;font-size:13px;letter-spacing:0.8px;text-transform:uppercase;padding:12px;cursor:pointer;border:2px solid var(--black);}
+  .save{background:var(--black);color:#fff;}
+  .cancel{background:var(--paper);color:var(--black);}
+  /* ============ FOOTER TOOLBAR ============ */
+  .toolbar{
+    position:fixed;bottom:0;left:0;right:0;background:var(--black);z-index:40;
+    display:flex;gap:1px;border-top:4px solid var(--orange);
+  }
+  .toolbar button{
+    flex:1;background:var(--black);border:none;color:#fff;font-family:inherit;font-weight:600;
+    font-size:10px;letter-spacing:0.6px;text-transform:uppercase;padding:13px 6px;cursor:pointer;
+    display:flex;flex-direction:column;align-items:center;gap:4px;
+  }
+  .toolbar button:hover{background:#1c1c1c;}
+  .toolbar button .ic{font-size:16px;line-height:1;}
+  /* toast */
+  .toast{
+    position:fixed;bottom:84px;left:50%;transform:translateX(-50%) translateY(20px);
+    background:var(--black);color:#fff;padding:11px 20px;font-size:13px;font-weight:600;z-index:100;
+    opacity:0;transition:all .3s;pointer-events:none;border-left:4px solid var(--ltgreen);
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+  @media(max-width:560px){
+    .stat{min-width:33.33%;flex:none;}
+    .logtable .hide-sm{display:none;}
+    .marquee{padding:14px 16px 12px;}
+  }
+
+  /* ======= QUICK CAPTURE ======= */
+  .qc-fab{
+    position:fixed;right:16px;bottom:90px;width:52px;height:52px;border-radius:50%;
+    background:var(--orange);color:#fff;border:none;font-size:24px;cursor:pointer;
+    box-shadow:0 4px 16px rgba(0,0,0,0.25);z-index:50;display:grid;place-items:center;
+    transition:transform .15s;
+  }
+  .qc-fab:hover{transform:scale(1.08);}
+  .qc-sheet{
+    position:fixed;inset:0;z-index:91;display:none;align-items:flex-end;
+    background:rgba(10,10,10,0.4);
+  }
+  .qc-sheet.show{display:flex;}
+  .qc-box{
+    background:var(--paper);width:100%;padding:20px 16px 30px;
+    border-top:5px solid var(--orange);
+  }
+  .qc-box h3{font-size:13px;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px;font-weight:700;}
+  .qc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+  .qc-grid .full{grid-column:1/-1;}
+  .qc-fld label{display:block;font-size:10px;letter-spacing:0.8px;text-transform:uppercase;color:var(--ink2);font-weight:700;margin-bottom:4px;}
+  .qc-fld input,.qc-fld textarea{width:100%;border:1.5px solid var(--rule);padding:9px 10px;font-family:inherit;font-size:15px;border-radius:0;background:var(--paper);}
+  .qc-fld input:focus,.qc-fld textarea:focus{outline:none;border-color:var(--orange);}
+  .qc-lines{display:flex;gap:5px;flex-wrap:wrap;margin-top:2px;}
+  .qc-lp{
+    width:34px;height:34px;border-radius:50%;border:2px solid var(--rule);background:var(--paper);
+    cursor:pointer;font-weight:700;font-size:14px;display:grid;place-items:center;color:var(--ink2);
+  }
+  .qc-lp.sel{border-color:var(--black);color:#fff;}
+  .qc-acts{display:flex;gap:10px;margin-top:14px;}
+  .qc-acts button{flex:1;font-family:inherit;font-weight:700;font-size:14px;letter-spacing:0.5px;text-transform:uppercase;padding:13px;cursor:pointer;border:2px solid var(--black);}
+  .qc-save{background:var(--orange);color:#fff;border-color:var(--orange)!important;}
+  .qc-cancel{background:var(--paper);color:var(--black);}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="marquee">
+  <div class="marquee-left">
+    <h1>World Cup 2026 · Field Map</h1>
+    <div class="sub">Game So Global · Tri-State Event Log · Live Working Document</div>
+  </div>
+  <div class="bullets" id="headBullets"></div>
+</div>
+
+<!-- COUNTDOWN -->
+<div class="strip" id="statStrip"></div>
+
+<!-- CONTROLS -->
+<div class="controls">
+  <div class="toggle">
+    <button id="tabMap" class="on" onclick="setView('map')">◉ Map</button>
+    <button id="tabLog" onclick="setView('log')">☰ Log</button>
+  </div>
+  <input class="search" id="search" placeholder="Search venues, neighborhoods, nations…" oninput="render()">
+  <button class="btn-add" onclick="openForm()">+ Add Site</button>
+</div>
+
+<!-- FILTERS -->
+<div class="filters">
+  <div class="frow"><span class="flabel">Filter by line</span><div id="lineFilters" class="frow" style="width:100%"></div></div>
+  <div class="frow"><span class="flabel">Borough</span><div id="boroFilters" class="frow" style="width:100%"></div></div>
+  <div class="frow"><span class="flabel">Type</span><div id="typeFilters" class="frow" style="width:100%"></div></div>
+</div>
+
+<!-- MAP VIEW -->
+<div class="wrap" id="mapView"></div>
+<!-- LOG VIEW -->
+<div class="logwrap" id="logView" style="display:none"></div>
+
+<!-- MODAL -->
+<div class="scrim" id="scrim">
+  <div class="modal">
+    <div class="modal-head"><h2 id="formTitle">Add Event Site</h2><button class="x" onclick="closeForm()">×</button></div>
+    <div class="form">
+      <input type="hidden" id="f_id">
+      <div class="fld"><label>Venue / Event Name *</label><input id="f_name" placeholder="e.g. Gaúcho Sports Bar"></div>
+      <div class="fld"><label>Neighborhood *</label><input id="f_nabe" placeholder="e.g. Jackson Heights"></div>
+      <div class="fld"><label>Borough</label>
+        <select id="f_boro">
+          <option>Queens</option><option>Brooklyn</option><option>Manhattan</option>
+          <option>Bronx</option><option>Staten Island</option><option>New Jersey</option>
+          <option>Long Island</option><option>Westchester</option><option>Connecticut</option>
+        </select>
+      </div>
+      <div class="fld"><label>Subway / Transit Lines</label><div class="linepick" id="f_lines"></div>
+        <div class="hint">Tap all that serve this site. Use NJ/REG for regional rail / out-of-city.</div>
+      </div>
+      <div class="fld"><label>Type</label>
+        <select id="f_type">
+          <option value="Fan Zone">Fan Zone (official)</option>
+          <option value="Watch Party">Watch Party / Bar</option>
+          <option value="Cultural">Cultural Institution</option>
+          <option value="Community">Community Event</option>
+          <option value="Match">Match (stadium)</option>
+          <option value="Youth">Youth / Soccer Streets</option>
+        </select>
+      </div>
+      <div class="fld"><label>Date(s)</label><input id="f_date" placeholder="e.g. Jun 13 · or · Jun 11–27"></div>
+      <div class="fld"><label>Communities / Nations</label><input id="f_flags" placeholder="comma separated · e.g. Brazil, Morocco, Ecuador"></div>
+      <div class="fld"><label>Status</label>
+        <select id="f_status">
+          <option value="confirmed">Confirmed</option>
+          <option value="tracking">Tracking / unverified</option>
+          <option value="rumored">Rumored</option>
+        </select>
+      </div>
+      <div class="fld"><label>Notes / Source</label><textarea id="f_notes" rows="2" placeholder="Why it matters, who to contact, source link…"></textarea></div>
+      <div class="form-actions">
+        <button class="cancel" onclick="closeForm()">Cancel</button>
+        <button class="save" onclick="saveEvent()">Save Site</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOOLBAR -->
+<div class="toolbar">
+  <button onclick="openForm()"><span class="ic">＋</span>Add Site</button>
+  <button onclick="exportData()"><span class="ic">⭳</span>Export</button>
+  <button onclick="document.getElementById('importer').click()"><span class="ic">⭱</span>Import</button>
+  <button onclick="resetData()"><span class="ic">↺</span>Reset</button>
+  <input type="file" id="importer" accept="application/json" style="display:none" onchange="importData(event)">
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ LINE DEFINITIONS (official MTA palette) ============ */
+const LINES = {
+  '1':{c:'var(--red)'},'2':{c:'var(--red)'},'3':{c:'var(--red)'},
+  '4':{c:'var(--green)'},'5':{c:'var(--green)'},'6':{c:'var(--green)'},
+  '7':{c:'var(--purple)'},
+  'A':{c:'var(--blue)'},'C':{c:'var(--blue)'},'E':{c:'var(--blue)'},
+  'B':{c:'var(--orange)'},'D':{c:'var(--orange)'},'F':{c:'var(--orange)'},'M':{c:'var(--orange)'},
+  'G':{c:'var(--ltgreen)'},
+  'J':{c:'var(--brown)'},'Z':{c:'var(--brown)'},
+  'L':{c:'var(--grey)',dark:true},
+  'N':{c:'var(--yellow)',dark:true},'Q':{c:'var(--yellow)',dark:true},'R':{c:'var(--yellow)',dark:true},'W':{c:'var(--yellow)',dark:true},
+  'S':{c:'var(--dgrey)'},
+  'NJ':{c:'var(--dgrey)'},'REG':{c:'var(--dgrey)'}
+};
+const LINE_ORDER = ['1','2','3','4','5','6','7','A','C','E','B','D','F','M','G','J','Z','L','N','Q','R','W','S','NJ','REG'];
+const TYPE_COLORS = {
+  'Fan Zone':'var(--purple)','Watch Party':'var(--orange)','Cultural':'var(--blue)',
+  'Community':'var(--green)','Match':'var(--red)','Youth':'var(--ltgreen)'
+};
+
+/* ============ SEED DATA — everything from our research ============ */
+const SEED = [
+  {name:"NYNJ Fan Zone Queens",nabe:"Flushing Meadows–Corona Park",boro:"Queens",lines:["7"],type:"Fan Zone",date:"Jun 11–27",flags:["All Nations"],status:"confirmed",notes:"USTA Billie Jean King National Tennis Center / Louis Armstrong Stadium. Free, advance ticket via Live Nation. Cap 10,000. THE ANCHOR. 7 → Mets-Willets Point."},
+  {name:"Rockefeller Center Fan Village",nabe:"Midtown",boro:"Manhattan",lines:["B","D","F","M"],type:"Fan Zone",date:"Jul 4–19",flags:["All Nations"],status:"confirmed",notes:"Telemundo partnership. Rink converts to soccer pitch. 'Legacies of Champions' exhibition (Hyundai) runs alongside."},
+  {name:"Brooklyn Fan Zone",nabe:"Brooklyn Bridge Park",boro:"Brooklyn",lines:["A","C","F"],type:"Fan Zone",date:"Jun 13–Jul 19",flags:["All Nations"],status:"confirmed",notes:"Full tournament run. Also Photoville 15th anniversary territory."},
+  {name:"Staten Island Fan Zone",nabe:"SIUH Community Park",boro:"Staten Island",lines:["S"],type:"Fan Zone",date:"Jun 29–Jul 2",flags:["All Nations"],status:"confirmed",notes:"Short window. SI Ferry + bus."},
+  {name:"Hudson Yards Big Screen",nabe:"Hudson Yards",boro:"Manhattan",lines:["7"],type:"Fan Zone",date:"Jun 11–Jul 19",flags:["All Nations"],status:"confirmed",notes:"Public Square & Gardens screenings. 7 terminus. Closest fan hub to NJ stadium access."},
+  {name:"New York New Jersey Stadium",nabe:"East Rutherford",boro:"New Jersey",lines:["NJ"],type:"Match",date:"Jun 13–Jul 19",flags:["Brazil","Morocco","France","Senegal","Norway","Ecuador","Germany","Panama","England"],status:"confirmed",notes:"fka MetLife. 8 matches incl. FINAL Jul 19. NJ Transit $98 RT / shuttle $20 (20% reserved for NYers). No parking."},
+  {name:"Roosevelt Avenue Corridor",nabe:"Jackson Heights",boro:"Queens",lines:["7","E","F","M","R"],type:"Watch Party",date:"Jun 11–Jul 19",flags:["Colombia","Ecuador","Mexico","Argentina","Peru"],status:"confirmed",notes:"Called most electric spot in 5 boroughs. The corridor IS the story. Latin American + South Asian diaspora converge. Day-1 shoot priority."},
+  {name:"Corona Plaza",nabe:"Corona",boro:"Queens",lines:["7"],type:"Community",date:"Jun 11–Jul 19",flags:["Dominican","Mexican","Ecuadorian"],status:"confirmed",notes:"12-min walk from Queens Fan Zone. Dense diaspora street life."},
+  {name:"Astoria Sports Bars",nabe:"Astoria",boro:"Queens",lines:["N","W"],type:"Watch Party",date:"Jun 11–Jul 19",flags:["Greece","Egypt","Brazil","Italy"],status:"tracking",notes:"Rivercrest + Trestle (woman-owned). Greek, Egyptian, Brazilian, Italian football culture."},
+  {name:"Soccer Tavern",nabe:"Sunset Park",boro:"Brooklyn",lines:["N","R"],type:"Watch Party",date:"Jun 22",flags:["Norway","Ireland"],status:"confirmed",notes:"Norwegian/Irish bar, owner Brendan Farley. Tagged in Mamdani's 200K-like IG post. Norway plays Jun 22."},
+  {name:"Michelle's Lounge",nabe:"Brooklyn",boro:"Brooklyn",lines:["2","5"],type:"Watch Party",date:"Jun 27",flags:["Panama"],status:"tracking",notes:"Repping Panama (plays Jun 27 vs England). From Mamdani IG diaspora-bar feature."},
+  {name:"Louis Armstrong House Museum",nabe:"Corona",boro:"Queens",lines:["7"],type:"Cultural",date:"Jun 11–Jul 19",flags:["African Diaspora"],status:"confirmed",notes:"#1 PARTNER TARGET. NYC Cultural Institutions Group (Sept 2025). Neighborhood Passport stamp. 75-seat venue. Armstrong Now! residency. 12-min walk from Fan Zone. Outreach OK pre-funding."},
+  {name:"Queens Museum",nabe:"Flushing Meadows",boro:"Queens",lines:["7"],type:"Cultural",date:"Jun 11–Jul 19",flags:["All Nations"],status:"confirmed",notes:"Inside the park w/ Fan Zone. Panorama of NYC. Pay-What-You-Wish. Artist residency. Passport stamp."},
+  {name:"The Paley Museum",nabe:"Midtown",boro:"Manhattan",lines:["E","M"],type:"Cultural",date:"TBD",flags:["All Nations"],status:"tracking",notes:"Track record of WC programming (2010 ESPN screenings, 2023 Women's WC). 'Where media + sports meet.' Pitch a panel/screening. Outreach post-June 1."},
+  {name:"El Museo del Barrio",nabe:"East Harlem",boro:"Manhattan",lines:["6"],type:"Cultural",date:"Jun 11–Jul 19",flags:["Latin America","Caribbean"],status:"confirmed",notes:"Latino/Caribbean institutional voice. Passport stamp. Aligns w/ Roosevelt Ave subjects' home countries."},
+  {name:"MOCADA",nabe:"Fort Greene",boro:"Brooklyn",lines:["C"],type:"Cultural",date:"Jun 11–Jul 19",flags:["African Diaspora"],status:"confirmed",notes:"Museum of Contemporary African Diasporan Arts. Passport stamp. Mission-aligned."},
+  {name:"Jamaica Center for Arts & Learning",nabe:"Jamaica",boro:"Queens",lines:["E","J","Z"],type:"Cultural",date:"Jun 11–Jul 19",flags:["Caribbean","African Diaspora"],status:"confirmed",notes:"ABNY grantee + Passport stamp. Listening-event venue candidate."},
+  {name:"Culture Lab LIC",nabe:"Long Island City",boro:"Queens",lines:["7","G"],type:"Cultural",date:"Jun 11–Jul 19",flags:["All Nations"],status:"confirmed",notes:"Passport stamp. Waterfront arts space. Event-host candidate."},
+  {name:"Lewis Latimer House",nabe:"Flushing",boro:"Queens",lines:["7"],type:"Cultural",date:"Jun 11–Jul 19",flags:["African Diaspora"],status:"confirmed",notes:"Passport stamp. Historic house museum, Black inventor legacy."},
+  {name:"Tibet FC",nabe:"Jackson Heights / Woodside",boro:"Queens",lines:["7","E","F","M","R"],type:"Community",date:"TBD",flags:["Tibet"],status:"tracking",notes:"Cosmopolitan Soccer League D3. Won 2018 Gyalyum Chenmo Cup, 1,600 fans, Karmapa as chief guest. ABNY grantee — 2026 programming TBD. DM @tibetfcnynj post-June 1."},
+  {name:"DFB German House of Soccer",nabe:"TBD",boro:"Manhattan",lines:["REG"],type:"Watch Party",date:"Jun 13",flags:["Germany"],status:"tracking",notes:"'NYC's largest family WC watch party.' EA Sports activation. Switzerland v Qatar Jun 13. Likely multi-event run."},
+  {name:"Ritmos 60",nabe:"Queens",boro:"Queens",lines:["7"],type:"Watch Party",date:"TBD",flags:["Colombia","France"],status:"tracking",notes:"Ran pre-tournament Colombia v France viewing. Candidate for matchday programming. Follow up."},
+  {name:"Five Iron Golf",nabe:"Herald Sq / Grand Central",boro:"Manhattan",lines:["B","D","F","M","4","5","6","7"],type:"Watch Party",date:"Jun 25",flags:["USA"],status:"tracking",notes:"US match watch parties Jun 25. Two midtown locations."},
+  {name:"Arlo Williamsburg",nabe:"Williamsburg",boro:"Brooklyn",lines:["L"],type:"Watch Party",date:"Jul 19",flags:["All Nations"],status:"tracking",notes:"Final watch party. Heineken sponsor. Hotel lobby bar."},
+  {name:"Puttery NYC",nabe:"Flatiron",boro:"Manhattan",lines:["N","R","6"],type:"Watch Party",date:"Jul 19",flags:["All Nations"],status:"tracking",notes:"Final watch party 3–6 PM. 15-ft screens."},
+  {name:"Soccer Streets (50 schools)",nabe:"Citywide",boro:"Queens",lines:["REG"],type:"Youth",date:"Jun 11–Jul 19",flags:["Youth"],status:"confirmed",notes:"NYC DOT car-free school blocks + mini pitches. Kid-on-blocked-street = core GSG image. Identify Queens sites."},
+  {name:"Stony Brook Watch Party",nabe:"Stony Brook",boro:"Long Island",lines:["REG"],type:"Fan Zone",date:"Jun 12",flags:["USA","Canada","Paraguay","Bosnia"],status:"confirmed",notes:"Free, tickets req. USA v Paraguay + Canada v Bosnia. NYCFC + US Soccer Foundation. LIRR."},
+  {name:"Kensico Dam Plaza",nabe:"Valhalla",boro:"Westchester",lines:["REG"],type:"Fan Zone",date:"Jul 19",flags:["All Nations"],status:"confirmed",notes:"Hudson Valley Final watch party. Westchester SC. Metro-North."},
+  {"name":"43 Bar and Grill","nabe":"Sunnyside","boro":"Queens","lines":["7"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Ecuador","Colombia","Argentina","NYCFC"],"status":"confirmed","notes":"THE Queens soccer bar. Known for NYCFC and Red Bull NY watchalongs. Latin American matchday energy. Pair with Bolivian Llama Party next door."},
+  {"name":"Bolivian Llama Party","nabe":"Sunnyside","boro":"Queens","lines":["7"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Bolivia","South America"],"status":"confirmed","notes":"Only Bolivian spot in NYC. Pre-match salteña spot before 43 Bar and Grill. Community-rooted, GSG story angle."},
+  {"name":"Kabu Bar Lounge","nabe":"Flushing","boro":"Queens","lines":["7"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Latin America","Caribbean"],"status":"tracking","notes":"85-09 Northern Blvd, Flushing. Music + TVs + Latin American watch parties. 'Will put the game on if you ask nicely.' Good access/community vibe."},
+  {"name":"Armondo's","nabe":"Jackson Heights","boro":"Queens","lines":["E","F","M","R","7"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Ecuador","Colombia","South America"],"status":"confirmed","notes":"Confirmed participant in Five Borough Winners Special ($26 dining deals program). Roosevelt Ave corridor. 600 establishments enrolled citywide."},
+  {"name":"Queens Night Market","nabe":"Flushing Meadows–Corona Park","boro":"Queens","lines":["7"],"type":"Community","date":"Every Saturday Jun–Jul","flags":["All Nations"],"status":"confirmed","notes":"100+ vendors, every Saturday. Walking distance from Fan Zone Queens. Most diverse food market in NYC — direct GSG subject matter. Night shoots."},
+  {"name":"Banter Bar","nabe":"Williamsburg","boro":"Brooklyn","lines":["L"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"132 Havemeyer St. NYC's most respected soccer pub. Early opens for every game. Strangers celebrating together by halftime. Supporters club ties. Book table in advance for big matches."},
+  {"name":"Bar Bruno","nabe":"Carroll Gardens","boro":"Brooklyn","lines":["F","G"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Europe","Mexico","Latin America"],"status":"confirmed","notes":"Euro-Mexican café vibe. Deep soccer culture. Frozen margaritas. Laid-back alternative to packed fan zones."},
+  {"name":"Kent Ale House","nabe":"Brooklyn","boro":"Brooklyn","lines":["B","Q"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"Expansive beer selection, game-day energy, multiple screens. Good base for Bed-Stuy/Crown Heights diaspora shoots."},
+  {"name":"Turnmill","nabe":"Brooklyn","boro":"Brooklyn","lines":["L"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Europe","UK"],"status":"tracking","notes":"Brooklyn soccer pub. Regulars recognize each other. European-focus supporter culture — consistent, loyal, early opens. Authentic matchday setup."},
+  {"name":"Football Factory at Legends","nabe":"Koreatown","boro":"Manhattan","lines":["B","D","F","M","N","Q","R","W"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"Just off W. 33rd St. 30+ supporters groups. 100+ games/week. NYC's most established soccer bar. Between Rockefeller Fan Village and MetLife transit hub. Korean diaspora + global soccer culture intersection."},
+  {"name":"Smithfield Hall","nabe":"Midtown","boro":"Manhattan","lines":["1","2","3"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["UK","Ireland","All Nations"],"status":"confirmed","notes":"Near MSG. Self-described 'home of football in New York City.' Multiple screens, early opens for international kickoffs."},
+  {"name":"Sláinte Bar & Lounge","nabe":"Bowery","boro":"Manhattan","lines":["J","Z","6"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Ireland","UK","All Nations"],"status":"confirmed","notes":"304 Bowery. Projector + 14 TVs. Self-declared 'World Cup Soccer 2026 Headquarters.' Large groups welcome. Irish soccer bar, 24 craft draft lines."},
+  {"name":"Perelman Performing Arts Center","nabe":"World Trade Center","boro":"Manhattan","lines":["E","1","2","3","A","C"],"type":"Cultural","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"Match screenings on terrace throughout the summer starting Jun 11. Cultural institution meets outdoor soccer. Lower Manhattan anchor alongside Battery Park."},
+  {"name":"Battery Park Watch Parties","nabe":"Battery Park","boro":"Manhattan","lines":["4","5","1","R","W"],"type":"Fan Zone","date":"Jun 12–Jul 19","flags":["USA","All Nations"],"status":"confirmed","notes":"Free watch parties starting Jun 12 with USA vs Paraguay. Additional screenings through the Final. Waterfront backdrop. Free."},
+  {"name":"Pier 17 / South Street Seaport","nabe":"Seaport","boro":"Manhattan","lines":["2","3","4","5","J","Z"],"type":"Community","date":"Jun 11 onward","flags":["USA","All Nations"],"status":"confirmed","notes":"USA squad reveal was held here May 26. Live music and World Cup programming continuing through summer. Waterfront activation."},
+  {"name":"Red Rooster Harlem","nabe":"Harlem","boro":"Manhattan","lines":["2","3"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Ethiopia","African Diaspora","All Nations"],"status":"confirmed","notes":"Marcus Samuelsson's flagship. Five Borough Winners Special participant. Harlem as Black diaspora + soccer culture intersection — underreported angle. Ethiopian and African diaspora community."},
+  {"name":"Arthur Avenue / Little Italy Bronx","nabe":"Belmont","boro":"Bronx","lines":["B","D"],"type":"Community","date":"Jun 11–Jul 19","flags":["Italy","Portugal","Europe"],"status":"confirmed","notes":"Bronx's real Little Italy. Cafés and restaurants host Italian community watch parties. Most undervisited and most rewarding Bronx neighborhood. Direct GSG community story."},
+  {"name":"Flava of the Bronx","nabe":"Morrisania","boro":"Bronx","lines":["2","5"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Jamaica","Caribbean"],"status":"confirmed","notes":"3114 Third Ave. Yardie Watch Party for Jamaica vs New Caledonia (qualifier). Reggae Boyz fans. Oxtail Yardstyle Empanadas ($20). Caribbean diaspora Bronx anchor."},
+  {"name":"Bronx Alehouse","nabe":"Kingsbridge","boro":"Bronx","lines":["1","4"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"216 W. 238th St. Northernmost Bronx soccer bar in the map. Good for post-Arthur Ave routing."},
+  {"name":"Clinton Hall Belmont","nabe":"Belmont","boro":"Bronx","lines":["B","D"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Italy","All Nations"],"status":"tracking","notes":"601 E. 189th St. Near Arthur Avenue. Chain sports bar but in the heart of Italian Bronx — cultural surround matters."},
+  {"name":"Jersey Fan Hub","nabe":"Harrison","boro":"New Jersey","lines":["NJ"],"type":"Fan Zone","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"Sports Illustrated Stadium, Harrison NJ. PATH accessible from Lower Manhattan (NOT MetLife/NJ Transit route). Third official fan experience for NYNJ region. More community-rooted than Queens Fan Zone. PATH → Harrison stop."},
+  {"name":"NJ 21-County Community Fan Zones","nabe":"Statewide NJ","boro":"New Jersey","lines":["NJ"],"type":"Fan Zone","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"$5M NJ investment in community fan zones across all 21 NJ counties. Individual site details pending. Spread of diaspora NJ communities often overlooked in NY-centric coverage."},
+  {"name":"Ralph's Sports Bar","nabe":"Dongan Hills","boro":"Staten Island","lines":["S"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"1571 Richmond Rd. Staten Island soccer destination. SI World Cup coverage is thinnest in all our research — this is it."},
+  {"name":"Kills Boro Brewing Company","nabe":"Staten Island","boro":"Staten Island","lines":["S"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"Five Borough Winners Special ($26 deals) participant. SI craft beer + soccer. Staten Island community angle."},
+  {"name":"Rivercrest","nabe":"Astoria","boro":"Queens","lines":["N","W"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["Greece","Brazil","Italy","Egypt"],"status":"confirmed","notes":"Astoria soccer bar. Confirmed in multiple independent sources. Greek, Brazilian diaspora. Pre-existing community."},
+  {"name":"Singlecut Beersmiths","nabe":"Astoria","boro":"Queens","lines":["N","W"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"Queens craft brewery with large screening space. Known to show soccer matches. Good post-Fan Zone spot."},
+  {"name":"Trestle","nabe":"Astoria","boro":"Queens","lines":["N","W"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"Woman-owned Astoria sports bar. Previously noted in research. Confirmed soccer-watching destination in our Astoria entry."},
+  {"name":"La Baraka","nabe":"Little Neck","boro":"Queens","lines":["LIRR"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["France","North Africa","Algeria"],"status":"confirmed","notes":"Five Borough Winners Special participant. Little Neck Queens — far eastern Queens, underreported. North African/French diaspora community. Algeria plays France-adjacent matches."},
+  {"name":"Five Borough Winners Special Participants (citywide)","nabe":"Citywide","boro":"Queens","lines":["REG"],"type":"Community","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"600 bars/restaurants enrolled in $26 dining deals program. Full list published at nyc.gov. Welcome World Rewards check-in program → points → merch → Final tickets. This is the master venue list. Pull and filter for Queens + Brooklyn for targeted GSG sites."},
+  {"name":"Dumbo Arch","nabe":"DUMBO","boro":"Brooklyn","lines":["A","C","F"],"type":"Community","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"Historical outdoor screening location. Has hosted watch parties for major sporting events. Below the Manhattan Bridge overpass. Iconic visual backdrop."},
+  {"name":"Bryant Park","nabe":"Midtown","boro":"Manhattan","lines":["B","D","F","M"],"type":"Community","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"Has historically screened major sporting events. Likely World Cup programming. Midtown crossroads — international fan congregation point."},
+  {"name":"Hudson Yards Back Yard","nabe":"Hudson Yards","boro":"Manhattan","lines":["7"],"type":"Community","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"tracking","notes":"Outdoor events space. Has hosted large-scale screenings. 7 train terminus. Gateway to NJ stadium transport. Good pre-/post-match gathering point."},
+  {"name":"Brooklyn Bridge Park — Pier 1","nabe":"DUMBO / Brooklyn Heights","boro":"Brooklyn","lines":["A","C","F"],"type":"Fan Zone","date":"Jun 13–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"Official Brooklyn Fan Zone anchor. Full tournament duration June 13–Jul 19. Daily screenings with Manhattan skyline backdrop."},
+  {"name":"Bronx Terminal Market Fan Zone","nabe":"Highbridge","boro":"Bronx","lines":["4","B","D"],"type":"Fan Zone","date":"Jun 13–14","flags":["All Nations"],"status":"confirmed","notes":"Official Bronx Fan Zone. Very short window — June 13 and 14 only. Adjacent to Yankee Stadium area. 4/B/D trains."},
+  {"name":"Smorgasburg Williamsburg","nabe":"Williamsburg","boro":"Brooklyn","lines":["L"],"type":"Community","date":"Every Saturday Jun–Jul","flags":["All Nations"],"status":"tracking","notes":"Outdoor food market, Saturdays. Likely World Cup activation given tournament dates overlap. Brooklyn international food culture — 100+ vendors. Match days will draw crowd energy."},
+  {"name":"Naro","nabe":"Rockefeller Center","boro":"Manhattan","lines":["B","D","F","M"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"Restaurant inside Rockefeller Center. Five Borough Winners Special participant. Embedded in the official Fan Village footprint. Indoor dining with Fan Village energy outside."},
+  {"name":"Morgan's Brooklyn","nabe":"Prospect Heights","boro":"Brooklyn","lines":["2","3","4"],"type":"Watch Party","date":"Jun 11–Jul 19","flags":["All Nations"],"status":"confirmed","notes":"Prospect Heights. Five Borough Winners Special participant. Adjacent to Crown Heights — Caribbean and African diaspora community. Cross-borough GSG subject."}
+];
+
+/* ============ STATE ============ */
+let DATA=[];
+let view='map';
+let activeLines=new Set(), activeBoros=new Set(), activeTypes=new Set();
+const KEY='gsg_wc2026_fieldmap_v1';
+
+function load(){
+  try{const s=localStorage.getItem(KEY);DATA=s?JSON.parse(s):JSON.parse(JSON.stringify(SEED));}
+  catch(e){DATA=JSON.parse(JSON.stringify(SEED));}
+  if(!Array.isArray(DATA)||!DATA.length)DATA=JSON.parse(JSON.stringify(SEED));
+  DATA.forEach((d,i)=>{if(!d.id)d.id='ev'+i+'_'+Date.now();});
+}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(DATA));}catch(e){}}
+
+/* ============ HELPERS ============ */
+function bullet(line,size){
+  const def=LINES[line]||{c:'var(--dgrey)'};
+  const cls=def.dark?(def.c.includes('yellow')?'y':'l'):'';
+  const label = line==='NJ'?'NJ':line==='REG'?'⊕':line;
+  return `<span class="bul ${cls}" style="background:${def.c};${size?`width:${size}px;height:${size}px;font-size:${size*0.5}px;`:''}">${label}</span>`;
+}
+function miniBullet(line){
+  const def=LINES[line]||{c:'var(--dgrey)'};
+  const cls=def.dark?'y':'';
+  const label = line==='NJ'?'NJ':line==='REG'?'⊕':line;
+  return `<span class="mini ${cls}" style="background:${def.c}">${label}</span>`;
+}
+function daysTo(dateStr){
+  const target=new Date('2026-06-11T00:00:00-04:00');
+  const now=new Date();
+  return Math.max(0,Math.ceil((target-now)/(1000*60*60*24)));
+}
+
+/* ============ FILTER UI ============ */
+function buildFilters(){
+  const usedLines=LINE_ORDER.filter(l=>DATA.some(d=>(d.lines||[]).includes(l)));
+  document.getElementById('lineFilters').innerHTML=usedLines.map(l=>
+    `<button class="chip line ${activeLines.has(l)?'on':''}" onclick="toggleSet('line','${l}')">${miniBullet(l)} ${l==='NJ'?'NJ Transit':l==='REG'?'Regional':l}</button>`).join('');
+  const boros=[...new Set(DATA.map(d=>d.boro))];
+  document.getElementById('boroFilters').innerHTML=boros.map(b=>
+    `<button class="chip ${activeBoros.has(b)?'on':''}" onclick="toggleSet('boro','${b}')">${b}</button>`).join('');
+  const types=[...new Set(DATA.map(d=>d.type))];
+  document.getElementById('typeFilters').innerHTML=types.map(t=>
+    `<button class="chip ${activeTypes.has(t)?'on':''}" onclick="toggleSet('type','${t}')">${t}</button>`).join('');
+}
+function toggleSet(kind,val){
+  const set=kind==='line'?activeLines:kind==='boro'?activeBoros:activeTypes;
+  set.has(val)?set.delete(val):set.add(val);
+  buildFilters();render();
+}
+
+/* ============ FILTERING ============ */
+function filtered(){
+  const q=document.getElementById('search').value.toLowerCase().trim();
+  return DATA.filter(d=>{
+    if(activeLines.size && !(d.lines||[]).some(l=>activeLines.has(l)))return false;
+    if(activeBoros.size && !activeBoros.has(d.boro))return false;
+    if(activeTypes.size && !activeTypes.has(d.type))return false;
+    if(q){
+      const hay=(d.name+' '+d.nabe+' '+d.boro+' '+d.type+' '+(d.flags||[]).join(' ')+' '+(d.notes||'')).toLowerCase();
+      if(!hay.includes(q))return false;
+    }
+    return true;
+  });
+}
+
+/* ============ MAP (STRIP-MAP) RENDER ============ */
+function renderMap(){
+  const data=filtered();
+  const el=document.getElementById('mapView');
+  if(!data.length){el.innerHTML=emptyState();return;}
+  // group by primary line (first line listed), keep LINE_ORDER
+  const groups={};
+  data.forEach(d=>{
+    const primary=(d.lines&&d.lines[0])||'REG';
+    (groups[primary]=groups[primary]||[]).push(d);
+  });
+  let html='';
+  LINE_ORDER.forEach(line=>{
+    if(!groups[line])return;
+    const def=LINES[line]||{c:'var(--dgrey)'};
+    const items=groups[line];
+    html+=`<div class="line-card">
+      <div class="line-head">
+        ${bullet(line,34)}
+        <span class="lname">${lineName(line)}</span>
+        <span class="lcount">${items.length} site${items.length>1?'s':''}</span>
+      </div>
+      <div class="track">`;
+    items.forEach(d=>{
+      html+=stationRow(d,def.c);
+    });
+    html+=`</div></div>`;
+  });
+  el.innerHTML=html;
+}
+function lineName(line){
+  if(line==='NJ')return 'NJ Transit / Stadium';
+  if(line==='REG')return 'Regional & Citywide';
+  const names={'7':'Flushing Line','A':'Eighth Av','C':'Eighth Av','E':'Eighth Av','B':'Sixth Av','D':'Sixth Av','F':'Sixth Av','M':'Sixth Av','N':'Broadway','Q':'Broadway','R':'Broadway','W':'Broadway','1':'Broadway–7 Av','2':'7 Av','3':'7 Av','4':'Lexington Av','5':'Lexington Av','6':'Lexington Av','G':'Crosstown','J':'Nassau St','Z':'Nassau St','L':'14 St–Canarsie','S':'Shuttle'};
+  return (names[line]||'Line')+' · '+line+' train';
+}
+function stationRow(d,color){
+  const flags=(d.flags||[]).slice(0,5).map(f=>`<span class="pill flag">${f}</span>`).join('');
+  const tcol=TYPE_COLORS[d.type]||'var(--dgrey)';
+  const statusPill=d.status&&d.status!=='confirmed'?`<span class="pill status-${d.status}">${d.status}</span>`:'';
+  const allLines=(d.lines||[]).map(l=>miniBullet(l)).join(' ');
+  return `<div class="station" onclick="editEvent('${d.id}')">
+    <div class="stwrap"><span class="stline" style="background:${color}"></span><span class="stdot" style="border-color:${color}"></span></div>
+    <div class="stbody">
+      <div class="stname">${esc(d.name)}</div>
+      <div class="stnabe">${esc(d.nabe)} · ${esc(d.boro)}</div>
+      ${d.date?`<span class="stdate">${esc(d.date)}</span>`:''}
+      <div class="pills">
+        <span class="pill type" style="background:${tcol}">${esc(d.type)}</span>
+        ${statusPill}${flags}
+      </div>
+      <div class="pills" style="margin-top:6px">${allLines}</div>
+      ${d.notes?`<div class="stmeta">${esc(d.notes)}</div>`:''}
+    </div>
+  </div>`;
+}
+
+/* ============ LOG (TABLE) RENDER ============ */
+let sortKey='date',sortDir=1;
+function renderLog(){
+  const data=filtered().slice().sort((a,b)=>{
+    let x=(a[sortKey]||'').toString().toLowerCase(),y=(b[sortKey]||'').toString().toLowerCase();
+    return x<y?-sortDir:x>y?sortDir:0;
+  });
+  const el=document.getElementById('logView');
+  if(!data.length){el.innerHTML=emptyState();return;}
+  let html=`<table class="logtable"><thead><tr>
+    ${th('name','Venue')}${th('nabe','Neighborhood')}${th('boro','Boro','hide-sm')}
+    <th class="hide-sm">Lines</th>${th('type','Type')}${th('date','Date')}${th('status','Status','hide-sm')}
+  </tr></thead><tbody>`;
+  data.forEach(d=>{
+    const tcol=TYPE_COLORS[d.type]||'var(--dgrey)';
+    html+=`<tr onclick="editEvent('${d.id}')" style="cursor:pointer">
+      <td class="ev">${esc(d.name)}${d.flags&&d.flags.length?`<div style="font-size:11px;color:var(--ink2);font-weight:400;margin-top:3px">${d.flags.join(' · ')}</div>`:''}</td>
+      <td>${esc(d.nabe)}</td>
+      <td class="hide-sm">${esc(d.boro)}</td>
+      <td class="hide-sm"><div class="lines-cell">${(d.lines||[]).map(miniBullet).join('')}</div></td>
+      <td><span class="pill type" style="background:${tcol};color:#fff">${esc(d.type)}</span></td>
+      <td style="white-space:nowrap;font-weight:600">${esc(d.date||'—')}</td>
+      <td class="hide-sm">${d.status||'confirmed'}</td>
+    </tr>`;
+  });
+  html+='</tbody></table>';
+  el.innerHTML=html;
+}
+function th(key,label,cls){
+  const ar=sortKey===key?(sortDir>0?'▲':'▼'):'';
+  return `<th class="${cls||''}" onclick="setSort('${key}')">${label}<span class="ar">${ar}</span></th>`;
+}
+function setSort(k){if(sortKey===k)sortDir*=-1;else{sortKey=k;sortDir=1;}render();}
+
+function emptyState(){
+  return `<div class="empty"><div class="big">No sites match your filters</div>Try clearing a filter, or tap <b>+ Add Site</b> to log a new find.</div>`;
+}
+
+/* ============ STATS ============ */
+function renderStats(){
+  const d=daysTo();
+  const total=DATA.length;
+  const confirmed=DATA.filter(x=>x.status==='confirmed'||!x.status).length;
+  const queens=DATA.filter(x=>x.boro==='Queens').length;
+  const nations=new Set();DATA.forEach(x=>(x.flags||[]).forEach(f=>nations.add(f)));
+  document.getElementById('statStrip').innerHTML=`
+    <div class="stat"><div class="n">${d}</div><div class="k">Days to Kickoff</div></div>
+    <div class="stat"><div class="n">${total}</div><div class="k">Sites Logged</div></div>
+    <div class="stat"><div class="n">${confirmed}</div><div class="k">Confirmed</div></div>
+    <div class="stat"><div class="n">${queens}</div><div class="k">Queens Sites</div></div>
+    <div class="stat"><div class="n">${nations.size}</div><div class="k">Communities</div></div>`;
+}
+
+/* ============ VIEW SWITCH ============ */
+function setView(v){
+  view=v;
+  document.getElementById('tabMap').classList.toggle('on',v==='map');
+  document.getElementById('tabLog').classList.toggle('on',v==='log');
+  document.getElementById('mapView').style.display=v==='map'?'block':'none';
+  document.getElementById('logView').style.display=v==='log'?'block':'none';
+  render();
+}
+function render(){buildFilters();renderStats();view==='map'?renderMap():renderLog();}
+
+/* ============ FORM ============ */
+function buildLinePicker(sel){
+  document.getElementById('f_lines').innerHTML=LINE_ORDER.map(l=>{
+    const def=LINES[l];const on=sel&&sel.includes(l);
+    const label=l==='NJ'?'NJ':l==='REG'?'⊕':l;
+    return `<button type="button" class="lp ${on?'sel':''}" data-line="${l}" onclick="toggleLP(this)" style="${on?`background:${def.c};border-color:${def.c};color:${def.dark?'#000':'#fff'}`:''}">${label}</button>`;
+  }).join('');
+}
+function toggleLP(btn){
+  const l=btn.dataset.line,def=LINES[l];
+  if(btn.classList.contains('sel')){btn.classList.remove('sel');btn.style.cssText='';}
+  else{btn.classList.add('sel');btn.style.cssText=`background:${def.c};border-color:${def.c};color:${def.dark?'#000':'#fff'}`;}
+}
+function openForm(){
+  document.getElementById('formTitle').textContent='Add Event Site';
+  ['f_id','f_name','f_nabe','f_date','f_flags','f_notes'].forEach(i=>document.getElementById(i).value='');
+  document.getElementById('f_boro').value='Queens';
+  document.getElementById('f_type').value='Watch Party';
+  document.getElementById('f_status').value='tracking';
+  buildLinePicker([]);
+  document.getElementById('scrim').classList.add('show');
+}
+function editEvent(id){
+  const d=DATA.find(x=>x.id===id);if(!d)return;
+  document.getElementById('formTitle').textContent='Edit Event Site';
+  document.getElementById('f_id').value=d.id;
+  document.getElementById('f_name').value=d.name||'';
+  document.getElementById('f_nabe').value=d.nabe||'';
+  document.getElementById('f_boro').value=d.boro||'Queens';
+  document.getElementById('f_type').value=d.type||'Watch Party';
+  document.getElementById('f_date').value=d.date||'';
+  document.getElementById('f_flags').value=(d.flags||[]).join(', ');
+  document.getElementById('f_status').value=d.status||'confirmed';
+  document.getElementById('f_notes').value=d.notes||'';
+  buildLinePicker(d.lines||[]);
+  document.getElementById('scrim').classList.add('show');
+}
+function closeForm(){document.getElementById('scrim').classList.remove('show');}
+function saveEvent(){
+  const name=document.getElementById('f_name').value.trim();
+  const nabe=document.getElementById('f_nabe').value.trim();
+  if(!name||!nabe){toast('Name and neighborhood required');return;}
+  const lines=[...document.querySelectorAll('#f_lines .lp.sel')].map(b=>b.dataset.line);
+  const flags=document.getElementById('f_flags').value.split(',').map(s=>s.trim()).filter(Boolean);
+  const id=document.getElementById('f_id').value;
+  const obj={
+    name,nabe,
+    boro:document.getElementById('f_boro').value,
+    lines,
+    type:document.getElementById('f_type').value,
+    date:document.getElementById('f_date').value.trim(),
+    flags,
+    status:document.getElementById('f_status').value,
+    notes:document.getElementById('f_notes').value.trim()
+  };
+  if(id){const idx=DATA.findIndex(x=>x.id===id);obj.id=id;DATA[idx]=obj;toast('Site updated');}
+  else{obj.id='ev_'+Date.now();DATA.unshift(obj);toast('Site added ✓');}
+  persist();closeForm();render();
+}
+
+/* ============ DATA I/O ============ */
+function exportData(){
+  const blob=new Blob([JSON.stringify(DATA,null,2)],{type:'application/json'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='gsg_wc2026_sites_'+new Date().toISOString().slice(0,10)+'.json';
+  a.click();toast('Exported '+DATA.length+' sites');
+}
+function importData(e){
+  const file=e.target.files[0];if(!file)return;
+  const r=new FileReader();
+  r.onload=()=>{
+    try{const arr=JSON.parse(r.result);
+      if(Array.isArray(arr)){
+        arr.forEach((d,i)=>{if(!d.id)d.id='imp'+i+'_'+Date.now();});
+        DATA=arr;persist();render();toast('Imported '+arr.length+' sites');
+      }else toast('Invalid file');
+    }catch(err){toast('Could not read file');}
+  };
+  r.readAsText(file);e.target.value='';
+}
+function resetData(){
+  if(confirm('Reset to the original researched site list? Your added sites will be cleared (export first if you want a backup).')){
+    DATA=JSON.parse(JSON.stringify(SEED));
+    DATA.forEach((d,i)=>d.id='ev'+i+'_'+Date.now());
+    persist();render();toast('Reset to seed data');
+  }
+}
+
+/* ============ UTIL ============ */
+function esc(s){return(s||'').toString().replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+let toastTimer;
+function toast(msg){
+  const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2200);
+}
+/* ===== QUICK CAPTURE ===== */
+function openQC(){
+  ['qc_name','qc_nabe','qc_note'].forEach(i=>document.getElementById(i).value='');
+  document.getElementById('qc_boro').value='Queens';
+  // build line picker
+  const common=['7','E','F','M','R','N','W','A','C','J','L','B','D','1','2','3','4','5','6','G'];
+  document.getElementById('qc_lines').innerHTML=common.map(l=>{
+    const def=LINES[l]||{c:'var(--dgrey)'};
+    return `<button type="button" class="qc-lp" data-line="${l}" onclick="toggleQLP(this)">${l}</button>`;
+  }).join('');
+  document.getElementById('qcSheet').classList.add('show');
+  setTimeout(()=>document.getElementById('qc_name').focus(),100);
+}
+function closeQC(){document.getElementById('qcSheet').classList.remove('show');}
+function toggleQLP(btn){
+  const l=btn.dataset.line,def=LINES[l];
+  if(btn.classList.contains('sel')){btn.classList.remove('sel');btn.style.cssText='';}
+  else{btn.classList.add('sel');btn.style.cssText=`background:${def.c};border-color:${def.c};color:${def.dark?'#000':'#fff'}`;}
+}
+function saveQC(){
+  const name=document.getElementById('qc_name').value.trim();
+  const nabe=document.getElementById('qc_nabe').value.trim();
+  if(!name||!nabe){toast('Name and neighborhood required');return;}
+  const lines=[...document.querySelectorAll('#qc_lines .qc-lp.sel')].map(b=>b.dataset.line);
+  const obj={
+    id:'qc_'+Date.now(),name,nabe,
+    boro:document.getElementById('qc_boro').value,
+    lines,type:'Watch Party',date:'',flags:[],
+    status:'tracking',
+    notes:document.getElementById('qc_note').value.trim()
+  };
+  DATA.unshift(obj);persist();closeQC();render();
+  toast('⚡ ' + name + ' saved');
+}
+// close QC sheet on backdrop tap
+document.getElementById('qcSheet').addEventListener('click',function(e){
+  if(e.target===this)closeQC();
+});
+
+
+/* ============ INIT ============ */
+document.getElementById('headBullets').innerHTML=['7','E','F','M','R'].map(l=>bullet(l)).join('');
+load();render();
+</script>
+
+<!-- QUICK CAPTURE FAB -->
+<button class="qc-fab" onclick="openQC()" title="Quick Add Site">⚡</button>
+<div class="qc-sheet" id="qcSheet">
+  <div class="qc-box">
+    <h3>⚡ Quick Capture</h3>
+    <div class="qc-grid">
+      <div class="qc-fld full"><label>Venue / Event Name *</label><input id="qc_name" placeholder="Name of bar, venue, or event" autocomplete="off"></div>
+      <div class="qc-fld"><label>Neighborhood *</label><input id="qc_nabe" placeholder="e.g. Jackson Heights" autocomplete="off"></div>
+      <div class="qc-fld"><label>Borough</label>
+        <select id="qc_boro" style="width:100%;border:1.5px solid var(--rule);padding:9px 10px;font-family:inherit;font-size:15px;border-radius:0;background:var(--paper);">
+          <option>Queens</option><option>Brooklyn</option><option>Manhattan</option>
+          <option>Bronx</option><option>Staten Island</option><option>New Jersey</option>
+        </select>
+      </div>
+      <div class="qc-fld full"><label>Lines</label><div class="qc-lines" id="qc_lines"></div></div>
+      <div class="qc-fld full"><label>Quick Note</label><textarea id="qc_note" rows="2" placeholder="Why it matters, source, who told you…" style="resize:none;"></textarea></div>
+    </div>
+    <div class="qc-acts">
+      <button class="qc-cancel" onclick="closeQC()">Cancel</button>
+      <button class="qc-save" onclick="saveQC()">Save Site ⚡</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

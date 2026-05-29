@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1576 840" role="img" aria-labelledby="title desc">
+  <title id="title">NATIONS flag quilt letterfield style exploration</title>
+  <desc id="desc">A production comparison SVG for the Game So Global NATIONS mosaic, using all 48 normalized World Cup 2026 flag assets in an 8 by 6 tile quilt with NATIONS cut as a large letterfield overlay.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0b0d12; }
+      .tile rect { fill: #10141c; stroke: rgba(255,255,255,.22); stroke-width: 2; vector-effect: non-scaling-stroke; }
+      .tile image { clip-path: inset(0 round 0); }
+      .code { fill: rgba(255,255,255,.88); font: 700 22px/1 Arial, Helvetica, sans-serif; letter-spacing: .08em; paint-order: stroke; stroke: rgba(0,0,0,.72); stroke-width: 5; stroke-linejoin: round; }
+      .letter-mask-text { fill: #fff; font: 950 228px/1 Arial Black, Arial, Helvetica, sans-serif; }
+      .letter-outline { fill: none; stroke: rgba(255,255,255,.92); stroke-width: 5; vector-effect: non-scaling-stroke; }
+      .letter-shadow { fill: none; stroke: rgba(0,0,0,.72); stroke-width: 18; vector-effect: non-scaling-stroke; }
+      .caption { fill: rgba(255,255,255,.82); font: 700 18px/1.2 Arial, Helvetica, sans-serif; letter-spacing: .12em; }
+      .rule { stroke: rgba(255,255,255,.24); stroke-width: 2; vector-effect: non-scaling-stroke; }
+    </style>
+    <clipPath id="nations-letterfield">
+      <text class="letter-mask-text" x="788" y="322" text-anchor="middle">NATIONS</text>
+      <text class="letter-mask-text" x="788" y="536" text-anchor="middle">NATIONS</text>
+      <text class="letter-mask-text" x="788" y="750" text-anchor="middle">NATIONS</text>
+    </clipPath>
+    <g id="flag-grid">
+      <g class="tile" transform="translate(40 40)"><title>Algeria (ALG)</title><rect width="180" height="120"/><image href="../../../flags/normalized/algeria.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">ALG</text></g>
+      <g class="tile" transform="translate(228 40)"><title>Argentina (ARG)</title><rect width="180" height="120"/><image href="../../../flags/normalized/argentina.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">ARG</text></g>
+      <g class="tile" transform="translate(416 40)"><title>Australia (AUS)</title><rect width="180" height="120"/><image href="../../../flags/normalized/australia.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">AUS</text></g>
+      <g class="tile" transform="translate(604 40)"><title>Austria (AUT)</title><rect width="180" height="120"/><image href="../../../flags/normalized/austria.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">AUT</text></g>
+      <g class="tile" transform="translate(792 40)"><title>Belgium (BEL)</title><rect width="180" height="120"/><image href="../../../flags/normalized/belgium.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">BEL</text></g>
+      <g class="tile" transform="translate(980 40)"><title>Bosnia and Herzegovina (BIH)</title><rect width="180" height="120"/><image href="../../../flags/normalized/bosnia-and-herzegovina.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">BIH</text></g>
+      <g class="tile" transform="translate(1168 40)"><title>Brazil (BRA)</title><rect width="180" height="120"/><image href="../../../flags/normalized/brazil.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">BRA</text></g>
+      <g class="tile" transform="translate(1356 40)"><title>Cabo Verde (CPV)</title><rect width="180" height="120"/><image href="../../../flags/normalized/cabo-verde.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">CPV</text></g>
+      <g class="tile" transform="translate(40 168)"><title>Canada (CAN)</title><rect width="180" height="120"/><image href="../../../flags/normalized/canada.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">CAN</text></g>
+      <g class="tile" transform="translate(228 168)"><title>Colombia (COL)</title><rect width="180" height="120"/><image href="../../../flags/normalized/colombia.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">COL</text></g>
+      <g class="tile" transform="translate(416 168)"><title>Congo DR (COD)</title><rect width="180" height="120"/><image href="../../../flags/normalized/congo-dr.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">COD</text></g>
+      <g class="tile" transform="translate(604 168)"><title>Croatia (CRO)</title><rect width="180" height="120"/><image href="../../../flags/normalized/croatia.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">CRO</text></g>
+      <g class="tile" transform="translate(792 168)"><title>Curacao (CUW)</title><rect width="180" height="120"/><image href="../../../flags/normalized/curacao.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">CUW</text></g>
+      <g class="tile" transform="translate(980 168)"><title>Czechia (CZE)</title><rect width="180" height="120"/><image href="../../../flags/normalized/czechia.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">CZE</text></g>
+      <g class="tile" transform="translate(1168 168)"><title>Cote d'Ivoire (CIV)</title><rect width="180" height="120"/><image href="../../../flags/normalized/cote-divoire.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">CIV</text></g>
+      <g class="tile" transform="translate(1356 168)"><title>Ecuador (ECU)</title><rect width="180" height="120"/><image href="../../../flags/normalized/ecuador.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">ECU</text></g>
+      <g class="tile" transform="translate(40 296)"><title>Egypt (EGY)</title><rect width="180" height="120"/><image href="../../../flags/normalized/egypt.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">EGY</text></g>
+      <g class="tile" transform="translate(228 296)"><title>England (ENG)</title><rect width="180" height="120"/><image href="../../../flags/normalized/england.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">ENG</text></g>
+      <g class="tile" transform="translate(416 296)"><title>France (FRA)</title><rect width="180" height="120"/><image href="../../../flags/normalized/france.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">FRA</text></g>
+      <g class="tile" transform="translate(604 296)"><title>Germany (GER)</title><rect width="180" height="120"/><image href="../../../flags/normalized/germany.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">GER</text></g>
+      <g class="tile" transform="translate(792 296)"><title>Ghana (GHA)</title><rect width="180" height="120"/><image href="../../../flags/normalized/ghana.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">GHA</text></g>
+      <g class="tile" transform="translate(980 296)"><title>Haiti (HAI)</title><rect width="180" height="120"/><image href="../../../flags/normalized/haiti.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">HAI</text></g>
+      <g class="tile" transform="translate(1168 296)"><title>IR Iran (IRN)</title><rect width="180" height="120"/><image href="../../../flags/normalized/ir-iran.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">IRN</text></g>
+      <g class="tile" transform="translate(1356 296)"><title>Iraq (IRQ)</title><rect width="180" height="120"/><image href="../../../flags/normalized/iraq.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">IRQ</text></g>
+      <g class="tile" transform="translate(40 424)"><title>Japan (JPN)</title><rect width="180" height="120"/><image href="../../../flags/normalized/japan.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">JPN</text></g>
+      <g class="tile" transform="translate(228 424)"><title>Jordan (JOR)</title><rect width="180" height="120"/><image href="../../../flags/normalized/jordan.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">JOR</text></g>
+      <g class="tile" transform="translate(416 424)"><title>Korea Republic (KOR)</title><rect width="180" height="120"/><image href="../../../flags/normalized/korea-republic.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">KOR</text></g>
+      <g class="tile" transform="translate(604 424)"><title>Mexico (MEX)</title><rect width="180" height="120"/><image href="../../../flags/normalized/mexico.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">MEX</text></g>
+      <g class="tile" transform="translate(792 424)"><title>Morocco (MAR)</title><rect width="180" height="120"/><image href="../../../flags/normalized/morocco.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">MAR</text></g>
+      <g class="tile" transform="translate(980 424)"><title>Netherlands (NED)</title><rect width="180" height="120"/><image href="../../../flags/normalized/netherlands.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">NED</text></g>
+      <g class="tile" transform="translate(1168 424)"><title>New Zealand (NZL)</title><rect width="180" height="120"/><image href="../../../flags/normalized/new-zealand.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">NZL</text></g>
+      <g class="tile" transform="translate(1356 424)"><title>Norway (NOR)</title><rect width="180" height="120"/><image href="../../../flags/normalized/norway.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">NOR</text></g>
+      <g class="tile" transform="translate(40 552)"><title>Panama (PAN)</title><rect width="180" height="120"/><image href="../../../flags/normalized/panama.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">PAN</text></g>
+      <g class="tile" transform="translate(228 552)"><title>Paraguay (PAR)</title><rect width="180" height="120"/><image href="../../../flags/normalized/paraguay.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">PAR</text></g>
+      <g class="tile" transform="translate(416 552)"><title>Portugal (POR)</title><rect width="180" height="120"/><image href="../../../flags/normalized/portugal.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">POR</text></g>
+      <g class="tile" transform="translate(604 552)"><title>Qatar (QAT)</title><rect width="180" height="120"/><image href="../../../flags/normalized/qatar.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">QAT</text></g>
+      <g class="tile" transform="translate(792 552)"><title>Saudi Arabia (KSA)</title><rect width="180" height="120"/><image href="../../../flags/normalized/saudi-arabia.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">KSA</text></g>
+      <g class="tile" transform="translate(980 552)"><title>Scotland (SCO)</title><rect width="180" height="120"/><image href="../../../flags/normalized/scotland.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">SCO</text></g>
+      <g class="tile" transform="translate(1168 552)"><title>Senegal (SEN)</title><rect width="180" height="120"/><image href="../../../flags/normalized/senegal.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">SEN</text></g>
+      <g class="tile" transform="translate(1356 552)"><title>South Africa (RSA)</title><rect width="180" height="120"/><image href="../../../flags/normalized/south-africa.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">RSA</text></g>
+      <g class="tile" transform="translate(40 680)"><title>Spain (ESP)</title><rect width="180" height="120"/><image href="../../../flags/normalized/spain.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">ESP</text></g>
+      <g class="tile" transform="translate(228 680)"><title>Sweden (SWE)</title><rect width="180" height="120"/><image href="../../../flags/normalized/sweden.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">SWE</text></g>
+      <g class="tile" transform="translate(416 680)"><title>Switzerland (SUI)</title><rect width="180" height="120"/><image href="../../../flags/normalized/switzerland.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">SUI</text></g>
+      <g class="tile" transform="translate(604 680)"><title>Tunisia (TUN)</title><rect width="180" height="120"/><image href="../../../flags/normalized/tunisia.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">TUN</text></g>
+      <g class="tile" transform="translate(792 680)"><title>Turkiye (TUR)</title><rect width="180" height="120"/><image href="../../../flags/normalized/turkiye.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">TUR</text></g>
+      <g class="tile" transform="translate(980 680)"><title>United States (USA)</title><rect width="180" height="120"/><image href="../../../flags/normalized/united-states.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">USA</text></g>
+      <g class="tile" transform="translate(1168 680)"><title>Uruguay (URU)</title><rect width="180" height="120"/><image href="../../../flags/normalized/uruguay.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">URU</text></g>
+      <g class="tile" transform="translate(1356 680)"><title>Uzbekistan (UZB)</title><rect width="180" height="120"/><image href="../../../flags/normalized/uzbekistan.svg" width="180" height="120" preserveAspectRatio="xMidYMid slice"/><text class="code" x="12" y="102">UZB</text></g>
+    </g>
+  </defs>
+  <rect class="bg" width="1576" height="840"/>
+  <use href="#flag-grid" opacity=".58"/>
+  <rect x="40" y="40" width="1496" height="760" fill="#070910" opacity=".44"/>
+  <use href="#flag-grid" clip-path="url(#nations-letterfield)"/>
+  <g aria-hidden="true">
+    <text class="letter-shadow" x="788" y="322" text-anchor="middle">NATIONS</text>
+    <text class="letter-shadow" x="788" y="536" text-anchor="middle">NATIONS</text>
+    <text class="letter-shadow" x="788" y="750" text-anchor="middle">NATIONS</text>
+    <text class="letter-outline" x="788" y="322" text-anchor="middle">NATIONS</text>
+    <text class="letter-outline" x="788" y="536" text-anchor="middle">NATIONS</text>
+    <text class="letter-outline" x="788" y="750" text-anchor="middle">NATIONS</text>
+  </g>
+  <line class="rule" x1="40" y1="24" x2="1536" y2="24"/>
+  <text class="caption" x="40" y="820">GAME SO GLOBAL / NATIONS MOSAIC / FLAG QUILT LETTERFIELD / 48 NORMALIZED FLAGS</text>
+</svg>

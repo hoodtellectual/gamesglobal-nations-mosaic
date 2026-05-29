@@ -1,0 +1,145 @@
+{
+  "project": "GAME S⚽️ GL🌎BAL. — Field Map",
+  "version": "v3-cowork-sync",
+  "last_updated": "2026-05-28",
+  "note": "PRIVATE PRODUCTION TOOL. Do not conflate with '48 Nations One City' (public editorial product).",
+  "aesthetic": "subway aesthetic — production use only",
+  "production_window": {
+    "world_cup": "2026-06-11 to 2026-07-19",
+    "basketball_bridge": "2026-09 to 2027-01",
+    "post_production": "2027-02 to 2027-04",
+    "release": "2027-05"
+  },
+  "base_location": "Queens, NY — most linguistically diverse place on earth",
+  "total_sites_logged": 65,
+  "community_tracks": [
+    {
+      "id": "HTI",
+      "nation": "Haiti 🇭🇹",
+      "priority": "personal — director's heritage",
+      "group": "Group C",
+      "queens_neighborhoods": ["Flatbush", "Crown Heights"],
+      "anchor_matches": [],
+      "story_angle": "Personal priority. First-generation Haitian-American lens — belonging, sacrifice, arrival.",
+      "shoot_status": "pre-production",
+      "sites": []
+    },
+    {
+      "id": "ECU",
+      "nation": "Ecuador 🇪🇨",
+      "priority": "high — largest diaspora in Queens",
+      "group": "TBD",
+      "queens_neighborhoods": ["Jackson Heights", "Roosevelt Ave corridor"],
+      "anchor_matches": [
+        { "date": "2026-06-25", "match": "Ecuador vs Germany", "venue": "MetLife Stadium" }
+      ],
+      "story_angle": "Roosevelt Ave is the unofficial capital of the Ecuadorian diaspora. Game day street energy.",
+      "shoot_status": "pre-production",
+      "sites": []
+    },
+    {
+      "id": "SEN",
+      "nation": "Senegal 🇸🇳",
+      "priority": "high — 2 MetLife matches",
+      "group": "TBD",
+      "queens_neighborhoods": ["Harlem (116th St)", "Jamaica"],
+      "anchor_matches": [
+        { "date": "2026-06-16", "match": "France vs Senegal", "venue": "MetLife Stadium" },
+        { "date": "2026-06-22", "match": "Norway vs Senegal", "venue": "MetLife Stadium" }
+      ],
+      "story_angle": "116th St Harlem Senegalese corridor. Two MetLife matches = two chances to document the full arc.",
+      "shoot_status": "pre-production",
+      "sites": []
+    },
+    {
+      "id": "TIB",
+      "nation": "Tibet (stateless)",
+      "priority": "high — community + spiritual story",
+      "group": "N/A — no national team",
+      "queens_neighborhoods": ["Jackson Heights", "Woodside"],
+      "partner": "Tibet FC (@tibetfcnynj)",
+      "anchor_matches": [],
+      "story_angle": "Stateless community playing football as cultural survival. Tibet FC in Queens — the most powerful story on the field map.",
+      "shoot_status": "pre-production",
+      "sites": []
+    },
+    {
+      "id": "BRA",
+      "nation": "Brazil 🇧🇷",
+      "priority": "high — Day 1 shoot",
+      "group": "TBD",
+      "queens_neighborhoods": ["Astoria", "Long Island City"],
+      "anchor_matches": [
+        { "date": "2026-06-13", "match": "Brazil vs Morocco", "venue": "MetLife Stadium", "note": "Day 1 shoot — opens the project" }
+      ],
+      "story_angle": "Brazil's global fanbase meets Queens street culture. Day 1 sets the visual tone of the whole project.",
+      "shoot_status": "pre-production",
+      "sites": []
+    },
+    {
+      "id": "MAR",
+      "nation": "Morocco 🇲🇦",
+      "priority": "medium",
+      "group": "TBD",
+      "queens_neighborhoods": ["Astoria", "Bay Ridge (Brooklyn adjacent)"],
+      "anchor_matches": [
+        { "date": "2026-06-13", "match": "Brazil vs Morocco", "venue": "MetLife Stadium" }
+      ],
+      "story_angle": "North African diaspora identity — post-2022 World Cup pride still burning.",
+      "shoot_status": "pre-production",
+      "sites": []
+    },
+    {
+      "id": "FRA",
+      "nation": "France 🇫🇷",
+      "priority": "medium",
+      "group": "TBD",
+      "queens_neighborhoods": ["Flatbush (Francophone Caribbean)", "Crown Heights"],
+      "anchor_matches": [
+        { "date": "2026-06-16", "match": "France vs Senegal", "venue": "MetLife Stadium" }
+      ],
+      "story_angle": "Francophone Caribbean community rooting for France — complex identity story.",
+      "shoot_status": "pre-production",
+      "sites": []
+    }
+  ],
+  "stadium_anchors": [
+    {
+      "venue": "MetLife Stadium",
+      "location": "East Rutherford, NJ",
+      "hosts_final": true,
+      "matches": [
+        { "date": "2026-06-13", "fixture": "Brazil vs Morocco", "tier": "marquee — Day 1" },
+        { "date": "2026-06-16", "fixture": "France vs Senegal", "tier": "high" },
+        { "date": "2026-06-22", "fixture": "Norway vs Senegal", "tier": "high" },
+        { "date": "2026-06-25", "fixture": "Ecuador vs Germany", "tier": "high" },
+        { "date": "2026-06-27", "fixture": "Panama vs England", "tier": "medium" },
+        { "date": "2026-07-19", "fixture": "THE FINAL", "tier": "flagship" }
+      ]
+    }
+  ],
+  "institutional_partners": [
+    { "name": "Louis Armstrong House Museum", "location": "Corona, Queens", "priority": "TOP — contact now", "role": "Cultural anchor + exhibition venue candidate" },
+    { "name": "Tibet FC", "handle": "@tibetfcnynj", "location": "Queens", "priority": "Contact now", "role": "Community subject + production partner" },
+    { "name": "El Museo del Barrio", "location": "East Harlem", "priority": "Post-funding", "role": "Latino/diaspora exhibition partner" },
+    { "name": "Queens Museum", "location": "Flushing, Queens", "priority": "Post-funding", "role": "Primary exhibition venue" },
+    { "name": "Paley Museum", "location": "NYC", "priority": "Post-funding", "role": "Media archive + exhibition" }
+  ],
+  "field_map_notes": {
+    "total_logged_sites": 65,
+    "sites_array_status": "Populate 'sites' arrays per community track as scouting progresses",
+    "site_schema": {
+      "site_id": "string",
+      "name": "string",
+      "address": "string",
+      "neighborhood": "string",
+      "type": "street | venue | institution | gathering space | market | religious site | park",
+      "shoot_priority": "high | medium | low",
+      "scouted": false,
+      "shot": false,
+      "notes": "string"
+    },
+    "weekly_research": "Wednesdays 9PM EST. Trigger: 'Run GSG Week N'. Week 2 complete. Week 3 next.",
+    "separate_from": "48 Nations One City (public editorial product with image slots — do NOT use this file for that)"
+  }
+}

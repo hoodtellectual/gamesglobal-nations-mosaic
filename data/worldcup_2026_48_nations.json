@@ -1,0 +1,519 @@
+{
+  "schema_version": "1.0.0",
+  "project": "GAME SO GLOBAL",
+  "asset_system": "NATIONS mosaic",
+  "tournament": {
+    "name": "FIFA World Cup 2026",
+    "host_nations": [
+      "Canada",
+      "Mexico",
+      "United States"
+    ],
+    "team_count": 48
+  },
+  "status": {
+    "team_count_verified": true,
+    "haiti_present": true,
+    "duplicate_nations": [],
+    "workspace_flag_assets_verified": true,
+    "visual_export_allowed": false,
+    "visual_export_blocker": "Normalized flag assets are present. Mosaic tile coverage validation is still required before final visual export.",
+    "normalized_flag_assets_verified": true
+  },
+  "provenance": {
+    "created_from": [
+      "Current FIFA qualified-teams list checked 2026-05-29",
+      "Project prototype checked: GS🌎 | Game So Global/🤝 05_Outreach & Partners/48-Nations-One-City-Prototype-V1.html",
+      "Project handoff checked: GS🌎 | Game So Global/🤝 05_Outreach & Partners/The-Great-48-Living-Document-Design-Handoff.md",
+      "Project PDF located but text extraction unavailable locally: GS🌎/Pitch decks, one sheets, Interactive PDFs 📊/48 Nations · One City — A Game So Global Guide · World Cup 2026.pdf"
+    ],
+    "notes": [
+      "The local prototype contains a 20-entry diaspora/community voting list, not the qualified 48-team tournament field.",
+      "No duplicated nations are intentionally included.",
+      "Country naming follows FIFA-style common names where available; file-safe slugs are stable lowercase ASCII."
+    ],
+    "flag_asset_source": "https://flagcdn.com, SVG files derived from Wikimedia Commons flag assets"
+  },
+  "nations": [
+    {
+      "name": "Algeria",
+      "slug": "algeria",
+      "fifa_code": "ALG",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/algeria.svg",
+      "flag_source": "https://flagcdn.com/dz.svg",
+      "flag_source_asset": "assets/flags/source/algeria.svg"
+    },
+    {
+      "name": "Argentina",
+      "slug": "argentina",
+      "fifa_code": "ARG",
+      "confederation": "CONMEBOL",
+      "qualification_path": "CONMEBOL qualifier",
+      "flag_asset": "assets/flags/normalized/argentina.svg",
+      "flag_source": "https://flagcdn.com/ar.svg",
+      "flag_source_asset": "assets/flags/source/argentina.svg"
+    },
+    {
+      "name": "Australia",
+      "slug": "australia",
+      "fifa_code": "AUS",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/australia.svg",
+      "flag_source": "https://flagcdn.com/au.svg",
+      "flag_source_asset": "assets/flags/source/australia.svg"
+    },
+    {
+      "name": "Austria",
+      "slug": "austria",
+      "fifa_code": "AUT",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/austria.svg",
+      "flag_source": "https://flagcdn.com/at.svg",
+      "flag_source_asset": "assets/flags/source/austria.svg"
+    },
+    {
+      "name": "Belgium",
+      "slug": "belgium",
+      "fifa_code": "BEL",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/belgium.svg",
+      "flag_source": "https://flagcdn.com/be.svg",
+      "flag_source_asset": "assets/flags/source/belgium.svg"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "slug": "bosnia-and-herzegovina",
+      "fifa_code": "BIH",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/bosnia-and-herzegovina.svg",
+      "flag_source": "https://flagcdn.com/ba.svg",
+      "flag_source_asset": "assets/flags/source/bosnia-and-herzegovina.svg"
+    },
+    {
+      "name": "Brazil",
+      "slug": "brazil",
+      "fifa_code": "BRA",
+      "confederation": "CONMEBOL",
+      "qualification_path": "CONMEBOL qualifier",
+      "flag_asset": "assets/flags/normalized/brazil.svg",
+      "flag_source": "https://flagcdn.com/br.svg",
+      "flag_source_asset": "assets/flags/source/brazil.svg"
+    },
+    {
+      "name": "Cabo Verde",
+      "slug": "cabo-verde",
+      "fifa_code": "CPV",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/cabo-verde.svg",
+      "flag_source": "https://flagcdn.com/cv.svg",
+      "flag_source_asset": "assets/flags/source/cabo-verde.svg"
+    },
+    {
+      "name": "Canada",
+      "slug": "canada",
+      "fifa_code": "CAN",
+      "confederation": "Concacaf",
+      "qualification_path": "Host nation",
+      "flag_asset": "assets/flags/normalized/canada.svg",
+      "flag_source": "https://flagcdn.com/ca.svg",
+      "flag_source_asset": "assets/flags/source/canada.svg"
+    },
+    {
+      "name": "Colombia",
+      "slug": "colombia",
+      "fifa_code": "COL",
+      "confederation": "CONMEBOL",
+      "qualification_path": "CONMEBOL qualifier",
+      "flag_asset": "assets/flags/normalized/colombia.svg",
+      "flag_source": "https://flagcdn.com/co.svg",
+      "flag_source_asset": "assets/flags/source/colombia.svg"
+    },
+    {
+      "name": "Congo DR",
+      "slug": "congo-dr",
+      "fifa_code": "COD",
+      "confederation": "CAF",
+      "qualification_path": "FIFA Play-Off Tournament",
+      "flag_asset": "assets/flags/normalized/congo-dr.svg",
+      "flag_source": "https://flagcdn.com/cd.svg",
+      "flag_source_asset": "assets/flags/source/congo-dr.svg"
+    },
+    {
+      "name": "Croatia",
+      "slug": "croatia",
+      "fifa_code": "CRO",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/croatia.svg",
+      "flag_source": "https://flagcdn.com/hr.svg",
+      "flag_source_asset": "assets/flags/source/croatia.svg"
+    },
+    {
+      "name": "Curacao",
+      "slug": "curacao",
+      "fifa_code": "CUW",
+      "confederation": "Concacaf",
+      "qualification_path": "Concacaf qualifier",
+      "flag_asset": "assets/flags/normalized/curacao.svg",
+      "flag_source": "https://flagcdn.com/cw.svg",
+      "flag_source_asset": "assets/flags/source/curacao.svg"
+    },
+    {
+      "name": "Czechia",
+      "slug": "czechia",
+      "fifa_code": "CZE",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/czechia.svg",
+      "flag_source": "https://flagcdn.com/cz.svg",
+      "flag_source_asset": "assets/flags/source/czechia.svg"
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "slug": "cote-divoire",
+      "fifa_code": "CIV",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/cote-divoire.svg",
+      "flag_source": "https://flagcdn.com/ci.svg",
+      "flag_source_asset": "assets/flags/source/cote-divoire.svg"
+    },
+    {
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "fifa_code": "ECU",
+      "confederation": "CONMEBOL",
+      "qualification_path": "CONMEBOL qualifier",
+      "flag_asset": "assets/flags/normalized/ecuador.svg",
+      "flag_source": "https://flagcdn.com/ec.svg",
+      "flag_source_asset": "assets/flags/source/ecuador.svg"
+    },
+    {
+      "name": "Egypt",
+      "slug": "egypt",
+      "fifa_code": "EGY",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/egypt.svg",
+      "flag_source": "https://flagcdn.com/eg.svg",
+      "flag_source_asset": "assets/flags/source/egypt.svg"
+    },
+    {
+      "name": "England",
+      "slug": "england",
+      "fifa_code": "ENG",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/england.svg",
+      "flag_source": "https://flagcdn.com/gb-eng.svg",
+      "flag_source_asset": "assets/flags/source/england.svg"
+    },
+    {
+      "name": "France",
+      "slug": "france",
+      "fifa_code": "FRA",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/france.svg",
+      "flag_source": "https://flagcdn.com/fr.svg",
+      "flag_source_asset": "assets/flags/source/france.svg"
+    },
+    {
+      "name": "Germany",
+      "slug": "germany",
+      "fifa_code": "GER",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/germany.svg",
+      "flag_source": "https://flagcdn.com/de.svg",
+      "flag_source_asset": "assets/flags/source/germany.svg"
+    },
+    {
+      "name": "Ghana",
+      "slug": "ghana",
+      "fifa_code": "GHA",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/ghana.svg",
+      "flag_source": "https://flagcdn.com/gh.svg",
+      "flag_source_asset": "assets/flags/source/ghana.svg"
+    },
+    {
+      "name": "Haiti",
+      "slug": "haiti",
+      "fifa_code": "HAI",
+      "confederation": "Concacaf",
+      "qualification_path": "Concacaf qualifier",
+      "flag_asset": "assets/flags/normalized/haiti.svg",
+      "flag_source": "https://flagcdn.com/ht.svg",
+      "flag_source_asset": "assets/flags/source/haiti.svg"
+    },
+    {
+      "name": "IR Iran",
+      "slug": "ir-iran",
+      "fifa_code": "IRN",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/ir-iran.svg",
+      "flag_source": "https://flagcdn.com/ir.svg",
+      "flag_source_asset": "assets/flags/source/ir-iran.svg"
+    },
+    {
+      "name": "Iraq",
+      "slug": "iraq",
+      "fifa_code": "IRQ",
+      "confederation": "AFC",
+      "qualification_path": "FIFA Play-Off Tournament",
+      "flag_asset": "assets/flags/normalized/iraq.svg",
+      "flag_source": "https://flagcdn.com/iq.svg",
+      "flag_source_asset": "assets/flags/source/iraq.svg"
+    },
+    {
+      "name": "Japan",
+      "slug": "japan",
+      "fifa_code": "JPN",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/japan.svg",
+      "flag_source": "https://flagcdn.com/jp.svg",
+      "flag_source_asset": "assets/flags/source/japan.svg"
+    },
+    {
+      "name": "Jordan",
+      "slug": "jordan",
+      "fifa_code": "JOR",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/jordan.svg",
+      "flag_source": "https://flagcdn.com/jo.svg",
+      "flag_source_asset": "assets/flags/source/jordan.svg"
+    },
+    {
+      "name": "Korea Republic",
+      "slug": "korea-republic",
+      "fifa_code": "KOR",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/korea-republic.svg",
+      "flag_source": "https://flagcdn.com/kr.svg",
+      "flag_source_asset": "assets/flags/source/korea-republic.svg"
+    },
+    {
+      "name": "Mexico",
+      "slug": "mexico",
+      "fifa_code": "MEX",
+      "confederation": "Concacaf",
+      "qualification_path": "Host nation",
+      "flag_asset": "assets/flags/normalized/mexico.svg",
+      "flag_source": "https://flagcdn.com/mx.svg",
+      "flag_source_asset": "assets/flags/source/mexico.svg"
+    },
+    {
+      "name": "Morocco",
+      "slug": "morocco",
+      "fifa_code": "MAR",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/morocco.svg",
+      "flag_source": "https://flagcdn.com/ma.svg",
+      "flag_source_asset": "assets/flags/source/morocco.svg"
+    },
+    {
+      "name": "Netherlands",
+      "slug": "netherlands",
+      "fifa_code": "NED",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/netherlands.svg",
+      "flag_source": "https://flagcdn.com/nl.svg",
+      "flag_source_asset": "assets/flags/source/netherlands.svg"
+    },
+    {
+      "name": "New Zealand",
+      "slug": "new-zealand",
+      "fifa_code": "NZL",
+      "confederation": "OFC",
+      "qualification_path": "OFC qualifier",
+      "flag_asset": "assets/flags/normalized/new-zealand.svg",
+      "flag_source": "https://flagcdn.com/nz.svg",
+      "flag_source_asset": "assets/flags/source/new-zealand.svg"
+    },
+    {
+      "name": "Norway",
+      "slug": "norway",
+      "fifa_code": "NOR",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/norway.svg",
+      "flag_source": "https://flagcdn.com/no.svg",
+      "flag_source_asset": "assets/flags/source/norway.svg"
+    },
+    {
+      "name": "Panama",
+      "slug": "panama",
+      "fifa_code": "PAN",
+      "confederation": "Concacaf",
+      "qualification_path": "Concacaf qualifier",
+      "flag_asset": "assets/flags/normalized/panama.svg",
+      "flag_source": "https://flagcdn.com/pa.svg",
+      "flag_source_asset": "assets/flags/source/panama.svg"
+    },
+    {
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "fifa_code": "PAR",
+      "confederation": "CONMEBOL",
+      "qualification_path": "CONMEBOL qualifier",
+      "flag_asset": "assets/flags/normalized/paraguay.svg",
+      "flag_source": "https://flagcdn.com/py.svg",
+      "flag_source_asset": "assets/flags/source/paraguay.svg"
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugal",
+      "fifa_code": "POR",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/portugal.svg",
+      "flag_source": "https://flagcdn.com/pt.svg",
+      "flag_source_asset": "assets/flags/source/portugal.svg"
+    },
+    {
+      "name": "Qatar",
+      "slug": "qatar",
+      "fifa_code": "QAT",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/qatar.svg",
+      "flag_source": "https://flagcdn.com/qa.svg",
+      "flag_source_asset": "assets/flags/source/qatar.svg"
+    },
+    {
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "fifa_code": "KSA",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/saudi-arabia.svg",
+      "flag_source": "https://flagcdn.com/sa.svg",
+      "flag_source_asset": "assets/flags/source/saudi-arabia.svg"
+    },
+    {
+      "name": "Scotland",
+      "slug": "scotland",
+      "fifa_code": "SCO",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/scotland.svg",
+      "flag_source": "https://flagcdn.com/gb-sct.svg",
+      "flag_source_asset": "assets/flags/source/scotland.svg"
+    },
+    {
+      "name": "Senegal",
+      "slug": "senegal",
+      "fifa_code": "SEN",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/senegal.svg",
+      "flag_source": "https://flagcdn.com/sn.svg",
+      "flag_source_asset": "assets/flags/source/senegal.svg"
+    },
+    {
+      "name": "South Africa",
+      "slug": "south-africa",
+      "fifa_code": "RSA",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/south-africa.svg",
+      "flag_source": "https://flagcdn.com/za.svg",
+      "flag_source_asset": "assets/flags/source/south-africa.svg"
+    },
+    {
+      "name": "Spain",
+      "slug": "spain",
+      "fifa_code": "ESP",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/spain.svg",
+      "flag_source": "https://flagcdn.com/es.svg",
+      "flag_source_asset": "assets/flags/source/spain.svg"
+    },
+    {
+      "name": "Sweden",
+      "slug": "sweden",
+      "fifa_code": "SWE",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/sweden.svg",
+      "flag_source": "https://flagcdn.com/se.svg",
+      "flag_source_asset": "assets/flags/source/sweden.svg"
+    },
+    {
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "fifa_code": "SUI",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/switzerland.svg",
+      "flag_source": "https://flagcdn.com/ch.svg",
+      "flag_source_asset": "assets/flags/source/switzerland.svg"
+    },
+    {
+      "name": "Tunisia",
+      "slug": "tunisia",
+      "fifa_code": "TUN",
+      "confederation": "CAF",
+      "qualification_path": "CAF qualifier",
+      "flag_asset": "assets/flags/normalized/tunisia.svg",
+      "flag_source": "https://flagcdn.com/tn.svg",
+      "flag_source_asset": "assets/flags/source/tunisia.svg"
+    },
+    {
+      "name": "Turkiye",
+      "slug": "turkiye",
+      "fifa_code": "TUR",
+      "confederation": "UEFA",
+      "qualification_path": "UEFA qualifier",
+      "flag_asset": "assets/flags/normalized/turkiye.svg",
+      "flag_source": "https://flagcdn.com/tr.svg",
+      "flag_source_asset": "assets/flags/source/turkiye.svg"
+    },
+    {
+      "name": "United States",
+      "slug": "united-states",
+      "fifa_code": "USA",
+      "confederation": "Concacaf",
+      "qualification_path": "Host nation",
+      "flag_asset": "assets/flags/normalized/united-states.svg",
+      "flag_source": "https://flagcdn.com/us.svg",
+      "flag_source_asset": "assets/flags/source/united-states.svg"
+    },
+    {
+      "name": "Uruguay",
+      "slug": "uruguay",
+      "fifa_code": "URU",
+      "confederation": "CONMEBOL",
+      "qualification_path": "CONMEBOL qualifier",
+      "flag_asset": "assets/flags/normalized/uruguay.svg",
+      "flag_source": "https://flagcdn.com/uy.svg",
+      "flag_source_asset": "assets/flags/source/uruguay.svg"
+    },
+    {
+      "name": "Uzbekistan",
+      "slug": "uzbekistan",
+      "fifa_code": "UZB",
+      "confederation": "AFC",
+      "qualification_path": "AFC qualifier",
+      "flag_asset": "assets/flags/normalized/uzbekistan.svg",
+      "flag_source": "https://flagcdn.com/uz.svg",
+      "flag_source_asset": "assets/flags/source/uzbekistan.svg"
+    }
+  ]
+}

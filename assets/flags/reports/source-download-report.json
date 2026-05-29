@@ -1,0 +1,343 @@
+{
+  "source": "https://flagcdn.com, SVG files derived from Wikimedia Commons flag assets",
+  "generated_at": "2026-05-29T01:46:32.097Z",
+  "downloaded": [
+    {
+      "name": "Algeria",
+      "slug": "algeria",
+      "code": "dz",
+      "path": "assets/flags/source/algeria.svg",
+      "source": "https://flagcdn.com/dz.svg"
+    },
+    {
+      "name": "Argentina",
+      "slug": "argentina",
+      "code": "ar",
+      "path": "assets/flags/source/argentina.svg",
+      "source": "https://flagcdn.com/ar.svg"
+    },
+    {
+      "name": "Australia",
+      "slug": "australia",
+      "code": "au",
+      "path": "assets/flags/source/australia.svg",
+      "source": "https://flagcdn.com/au.svg"
+    },
+    {
+      "name": "Austria",
+      "slug": "austria",
+      "code": "at",
+      "path": "assets/flags/source/austria.svg",
+      "source": "https://flagcdn.com/at.svg"
+    },
+    {
+      "name": "Belgium",
+      "slug": "belgium",
+      "code": "be",
+      "path": "assets/flags/source/belgium.svg",
+      "source": "https://flagcdn.com/be.svg"
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "slug": "bosnia-and-herzegovina",
+      "code": "ba",
+      "path": "assets/flags/source/bosnia-and-herzegovina.svg",
+      "source": "https://flagcdn.com/ba.svg"
+    },
+    {
+      "name": "Brazil",
+      "slug": "brazil",
+      "code": "br",
+      "path": "assets/flags/source/brazil.svg",
+      "source": "https://flagcdn.com/br.svg"
+    },
+    {
+      "name": "Cabo Verde",
+      "slug": "cabo-verde",
+      "code": "cv",
+      "path": "assets/flags/source/cabo-verde.svg",
+      "source": "https://flagcdn.com/cv.svg"
+    },
+    {
+      "name": "Canada",
+      "slug": "canada",
+      "code": "ca",
+      "path": "assets/flags/source/canada.svg",
+      "source": "https://flagcdn.com/ca.svg"
+    },
+    {
+      "name": "Colombia",
+      "slug": "colombia",
+      "code": "co",
+      "path": "assets/flags/source/colombia.svg",
+      "source": "https://flagcdn.com/co.svg"
+    },
+    {
+      "name": "Congo DR",
+      "slug": "congo-dr",
+      "code": "cd",
+      "path": "assets/flags/source/congo-dr.svg",
+      "source": "https://flagcdn.com/cd.svg"
+    },
+    {
+      "name": "Croatia",
+      "slug": "croatia",
+      "code": "hr",
+      "path": "assets/flags/source/croatia.svg",
+      "source": "https://flagcdn.com/hr.svg"
+    },
+    {
+      "name": "Curacao",
+      "slug": "curacao",
+      "code": "cw",
+      "path": "assets/flags/source/curacao.svg",
+      "source": "https://flagcdn.com/cw.svg"
+    },
+    {
+      "name": "Czechia",
+      "slug": "czechia",
+      "code": "cz",
+      "path": "assets/flags/source/czechia.svg",
+      "source": "https://flagcdn.com/cz.svg"
+    },
+    {
+      "name": "Cote d'Ivoire",
+      "slug": "cote-divoire",
+      "code": "ci",
+      "path": "assets/flags/source/cote-divoire.svg",
+      "source": "https://flagcdn.com/ci.svg"
+    },
+    {
+      "name": "Ecuador",
+      "slug": "ecuador",
+      "code": "ec",
+      "path": "assets/flags/source/ecuador.svg",
+      "source": "https://flagcdn.com/ec.svg"
+    },
+    {
+      "name": "Egypt",
+      "slug": "egypt",
+      "code": "eg",
+      "path": "assets/flags/source/egypt.svg",
+      "source": "https://flagcdn.com/eg.svg"
+    },
+    {
+      "name": "England",
+      "slug": "england",
+      "code": "gb-eng",
+      "path": "assets/flags/source/england.svg",
+      "source": "https://flagcdn.com/gb-eng.svg"
+    },
+    {
+      "name": "France",
+      "slug": "france",
+      "code": "fr",
+      "path": "assets/flags/source/france.svg",
+      "source": "https://flagcdn.com/fr.svg"
+    },
+    {
+      "name": "Germany",
+      "slug": "germany",
+      "code": "de",
+      "path": "assets/flags/source/germany.svg",
+      "source": "https://flagcdn.com/de.svg"
+    },
+    {
+      "name": "Ghana",
+      "slug": "ghana",
+      "code": "gh",
+      "path": "assets/flags/source/ghana.svg",
+      "source": "https://flagcdn.com/gh.svg"
+    },
+    {
+      "name": "Haiti",
+      "slug": "haiti",
+      "code": "ht",
+      "path": "assets/flags/source/haiti.svg",
+      "source": "https://flagcdn.com/ht.svg"
+    },
+    {
+      "name": "IR Iran",
+      "slug": "ir-iran",
+      "code": "ir",
+      "path": "assets/flags/source/ir-iran.svg",
+      "source": "https://flagcdn.com/ir.svg"
+    },
+    {
+      "name": "Iraq",
+      "slug": "iraq",
+      "code": "iq",
+      "path": "assets/flags/source/iraq.svg",
+      "source": "https://flagcdn.com/iq.svg"
+    },
+    {
+      "name": "Japan",
+      "slug": "japan",
+      "code": "jp",
+      "path": "assets/flags/source/japan.svg",
+      "source": "https://flagcdn.com/jp.svg"
+    },
+    {
+      "name": "Jordan",
+      "slug": "jordan",
+      "code": "jo",
+      "path": "assets/flags/source/jordan.svg",
+      "source": "https://flagcdn.com/jo.svg"
+    },
+    {
+      "name": "Korea Republic",
+      "slug": "korea-republic",
+      "code": "kr",
+      "path": "assets/flags/source/korea-republic.svg",
+      "source": "https://flagcdn.com/kr.svg"
+    },
+    {
+      "name": "Mexico",
+      "slug": "mexico",
+      "code": "mx",
+      "path": "assets/flags/source/mexico.svg",
+      "source": "https://flagcdn.com/mx.svg"
+    },
+    {
+      "name": "Morocco",
+      "slug": "morocco",
+      "code": "ma",
+      "path": "assets/flags/source/morocco.svg",
+      "source": "https://flagcdn.com/ma.svg"
+    },
+    {
+      "name": "Netherlands",
+      "slug": "netherlands",
+      "code": "nl",
+      "path": "assets/flags/source/netherlands.svg",
+      "source": "https://flagcdn.com/nl.svg"
+    },
+    {
+      "name": "New Zealand",
+      "slug": "new-zealand",
+      "code": "nz",
+      "path": "assets/flags/source/new-zealand.svg",
+      "source": "https://flagcdn.com/nz.svg"
+    },
+    {
+      "name": "Norway",
+      "slug": "norway",
+      "code": "no",
+      "path": "assets/flags/source/norway.svg",
+      "source": "https://flagcdn.com/no.svg"
+    },
+    {
+      "name": "Panama",
+      "slug": "panama",
+      "code": "pa",
+      "path": "assets/flags/source/panama.svg",
+      "source": "https://flagcdn.com/pa.svg"
+    },
+    {
+      "name": "Paraguay",
+      "slug": "paraguay",
+      "code": "py",
+      "path": "assets/flags/source/paraguay.svg",
+      "source": "https://flagcdn.com/py.svg"
+    },
+    {
+      "name": "Portugal",
+      "slug": "portugal",
+      "code": "pt",
+      "path": "assets/flags/source/portugal.svg",
+      "source": "https://flagcdn.com/pt.svg"
+    },
+    {
+      "name": "Qatar",
+      "slug": "qatar",
+      "code": "qa",
+      "path": "assets/flags/source/qatar.svg",
+      "source": "https://flagcdn.com/qa.svg"
+    },
+    {
+      "name": "Saudi Arabia",
+      "slug": "saudi-arabia",
+      "code": "sa",
+      "path": "assets/flags/source/saudi-arabia.svg",
+      "source": "https://flagcdn.com/sa.svg"
+    },
+    {
+      "name": "Scotland",
+      "slug": "scotland",
+      "code": "gb-sct",
+      "path": "assets/flags/source/scotland.svg",
+      "source": "https://flagcdn.com/gb-sct.svg"
+    },
+    {
+      "name": "Senegal",
+      "slug": "senegal",
+      "code": "sn",
+      "path": "assets/flags/source/senegal.svg",
+      "source": "https://flagcdn.com/sn.svg"
+    },
+    {
+      "name": "South Africa",
+      "slug": "south-africa",
+      "code": "za",
+      "path": "assets/flags/source/south-africa.svg",
+      "source": "https://flagcdn.com/za.svg"
+    },
+    {
+      "name": "Spain",
+      "slug": "spain",
+      "code": "es",
+      "path": "assets/flags/source/spain.svg",
+      "source": "https://flagcdn.com/es.svg"
+    },
+    {
+      "name": "Sweden",
+      "slug": "sweden",
+      "code": "se",
+      "path": "assets/flags/source/sweden.svg",
+      "source": "https://flagcdn.com/se.svg"
+    },
+    {
+      "name": "Switzerland",
+      "slug": "switzerland",
+      "code": "ch",
+      "path": "assets/flags/source/switzerland.svg",
+      "source": "https://flagcdn.com/ch.svg"
+    },
+    {
+      "name": "Tunisia",
+      "slug": "tunisia",
+      "code": "tn",
+      "path": "assets/flags/source/tunisia.svg",
+      "source": "https://flagcdn.com/tn.svg"
+    },
+    {
+      "name": "Turkiye",
+      "slug": "turkiye",
+      "code": "tr",
+      "path": "assets/flags/source/turkiye.svg",
+      "source": "https://flagcdn.com/tr.svg"
+    },
+    {
+      "name": "United States",
+      "slug": "united-states",
+      "code": "us",
+      "path": "assets/flags/source/united-states.svg",
+      "source": "https://flagcdn.com/us.svg"
+    },
+    {
+      "name": "Uruguay",
+      "slug": "uruguay",
+      "code": "uy",
+      "path": "assets/flags/source/uruguay.svg",
+      "source": "https://flagcdn.com/uy.svg"
+    },
+    {
+      "name": "Uzbekistan",
+      "slug": "uzbekistan",
+      "code": "uz",
+      "path": "assets/flags/source/uzbekistan.svg",
+      "source": "https://flagcdn.com/uz.svg"
+    }
+  ],
+  "failed": []
+}

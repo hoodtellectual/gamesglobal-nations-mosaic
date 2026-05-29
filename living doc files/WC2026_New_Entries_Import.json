@@ -1,0 +1,674 @@
+[
+  {
+    "name": "43 Bar and Grill",
+    "nabe": "Sunnyside",
+    "boro": "Queens",
+    "lines": [
+      "7"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Ecuador",
+      "Colombia",
+      "Argentina",
+      "NYCFC"
+    ],
+    "status": "confirmed",
+    "notes": "THE Queens soccer bar. Known for NYCFC and Red Bull NY watchalongs. Latin American matchday energy. Pair with Bolivian Llama Party next door.",
+    "id": "import_0_1779966664895"
+  },
+  {
+    "name": "Bolivian Llama Party",
+    "nabe": "Sunnyside",
+    "boro": "Queens",
+    "lines": [
+      "7"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Bolivia",
+      "South America"
+    ],
+    "status": "confirmed",
+    "notes": "Only Bolivian spot in NYC. Pre-match salteña spot before 43 Bar and Grill. Community-rooted, GSG story angle.",
+    "id": "import_1_1779966664895"
+  },
+  {
+    "name": "Kabu Bar Lounge",
+    "nabe": "Flushing",
+    "boro": "Queens",
+    "lines": [
+      "7"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Latin America",
+      "Caribbean"
+    ],
+    "status": "tracking",
+    "notes": "85-09 Northern Blvd, Flushing. Music + TVs + Latin American watch parties. 'Will put the game on if you ask nicely.' Good access/community vibe.",
+    "id": "import_2_1779966664895"
+  },
+  {
+    "name": "Armondo's",
+    "nabe": "Jackson Heights",
+    "boro": "Queens",
+    "lines": [
+      "E",
+      "F",
+      "M",
+      "R",
+      "7"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Ecuador",
+      "Colombia",
+      "South America"
+    ],
+    "status": "confirmed",
+    "notes": "Confirmed participant in Five Borough Winners Special ($26 dining deals program). Roosevelt Ave corridor. 600 establishments enrolled citywide.",
+    "id": "import_3_1779966664895"
+  },
+  {
+    "name": "Queens Night Market",
+    "nabe": "Flushing Meadows–Corona Park",
+    "boro": "Queens",
+    "lines": [
+      "7"
+    ],
+    "type": "Community",
+    "date": "Every Saturday Jun–Jul",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "100+ vendors, every Saturday. Walking distance from Fan Zone Queens. Most diverse food market in NYC — direct GSG subject matter. Night shoots.",
+    "id": "import_4_1779966664895"
+  },
+  {
+    "name": "Banter Bar",
+    "nabe": "Williamsburg",
+    "boro": "Brooklyn",
+    "lines": [
+      "L"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "132 Havemeyer St. NYC's most respected soccer pub. Early opens for every game. Strangers celebrating together by halftime. Supporters club ties. Book table in advance for big matches.",
+    "id": "import_5_1779966664895"
+  },
+  {
+    "name": "Bar Bruno",
+    "nabe": "Carroll Gardens",
+    "boro": "Brooklyn",
+    "lines": [
+      "F",
+      "G"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Europe",
+      "Mexico",
+      "Latin America"
+    ],
+    "status": "confirmed",
+    "notes": "Euro-Mexican café vibe. Deep soccer culture. Frozen margaritas. Laid-back alternative to packed fan zones.",
+    "id": "import_6_1779966664895"
+  },
+  {
+    "name": "Kent Ale House",
+    "nabe": "Brooklyn",
+    "boro": "Brooklyn",
+    "lines": [
+      "B",
+      "Q"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "Expansive beer selection, game-day energy, multiple screens. Good base for Bed-Stuy/Crown Heights diaspora shoots.",
+    "id": "import_7_1779966664895"
+  },
+  {
+    "name": "Turnmill",
+    "nabe": "Brooklyn",
+    "boro": "Brooklyn",
+    "lines": [
+      "L"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Europe",
+      "UK"
+    ],
+    "status": "tracking",
+    "notes": "Brooklyn soccer pub. Regulars recognize each other. European-focus supporter culture — consistent, loyal, early opens. Authentic matchday setup.",
+    "id": "import_8_1779966664895"
+  },
+  {
+    "name": "Football Factory at Legends",
+    "nabe": "Koreatown",
+    "boro": "Manhattan",
+    "lines": [
+      "B",
+      "D",
+      "F",
+      "M",
+      "N",
+      "Q",
+      "R",
+      "W"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Just off W. 33rd St. 30+ supporters groups. 100+ games/week. NYC's most established soccer bar. Between Rockefeller Fan Village and MetLife transit hub. Korean diaspora + global soccer culture intersection.",
+    "id": "import_9_1779966664895"
+  },
+  {
+    "name": "Smithfield Hall",
+    "nabe": "Midtown",
+    "boro": "Manhattan",
+    "lines": [
+      "1",
+      "2",
+      "3"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "UK",
+      "Ireland",
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Near MSG. Self-described 'home of football in New York City.' Multiple screens, early opens for international kickoffs.",
+    "id": "import_10_1779966664895"
+  },
+  {
+    "name": "Sláinte Bar & Lounge",
+    "nabe": "Bowery",
+    "boro": "Manhattan",
+    "lines": [
+      "J",
+      "Z",
+      "6"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Ireland",
+      "UK",
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "304 Bowery. Projector + 14 TVs. Self-declared 'World Cup Soccer 2026 Headquarters.' Large groups welcome. Irish soccer bar, 24 craft draft lines.",
+    "id": "import_11_1779966664895"
+  },
+  {
+    "name": "Perelman Performing Arts Center",
+    "nabe": "World Trade Center",
+    "boro": "Manhattan",
+    "lines": [
+      "E",
+      "1",
+      "2",
+      "3",
+      "A",
+      "C"
+    ],
+    "type": "Cultural",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Match screenings on terrace throughout the summer starting Jun 11. Cultural institution meets outdoor soccer. Lower Manhattan anchor alongside Battery Park.",
+    "id": "import_12_1779966664895"
+  },
+  {
+    "name": "Battery Park Watch Parties",
+    "nabe": "Battery Park",
+    "boro": "Manhattan",
+    "lines": [
+      "4",
+      "5",
+      "1",
+      "R",
+      "W"
+    ],
+    "type": "Fan Zone",
+    "date": "Jun 12–Jul 19",
+    "flags": [
+      "USA",
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Free watch parties starting Jun 12 with USA vs Paraguay. Additional screenings through the Final. Waterfront backdrop. Free.",
+    "id": "import_13_1779966664895"
+  },
+  {
+    "name": "Pier 17 / South Street Seaport",
+    "nabe": "Seaport",
+    "boro": "Manhattan",
+    "lines": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "J",
+      "Z"
+    ],
+    "type": "Community",
+    "date": "Jun 11 onward",
+    "flags": [
+      "USA",
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "USA squad reveal was held here May 26. Live music and World Cup programming continuing through summer. Waterfront activation.",
+    "id": "import_14_1779966664895"
+  },
+  {
+    "name": "Red Rooster Harlem",
+    "nabe": "Harlem",
+    "boro": "Manhattan",
+    "lines": [
+      "2",
+      "3"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Ethiopia",
+      "African Diaspora",
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Marcus Samuelsson's flagship. Five Borough Winners Special participant. Harlem as Black diaspora + soccer culture intersection — underreported angle. Ethiopian and African diaspora community.",
+    "id": "import_15_1779966664895"
+  },
+  {
+    "name": "Arthur Avenue / Little Italy Bronx",
+    "nabe": "Belmont",
+    "boro": "Bronx",
+    "lines": [
+      "B",
+      "D"
+    ],
+    "type": "Community",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Italy",
+      "Portugal",
+      "Europe"
+    ],
+    "status": "confirmed",
+    "notes": "Bronx's real Little Italy. Cafés and restaurants host Italian community watch parties. Most undervisited and most rewarding Bronx neighborhood. Direct GSG community story.",
+    "id": "import_16_1779966664895"
+  },
+  {
+    "name": "Flava of the Bronx",
+    "nabe": "Morrisania",
+    "boro": "Bronx",
+    "lines": [
+      "2",
+      "5"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Jamaica",
+      "Caribbean"
+    ],
+    "status": "confirmed",
+    "notes": "3114 Third Ave. Yardie Watch Party for Jamaica vs New Caledonia (qualifier). Reggae Boyz fans. Oxtail Yardstyle Empanadas ($20). Caribbean diaspora Bronx anchor.",
+    "id": "import_17_1779966664895"
+  },
+  {
+    "name": "Bronx Alehouse",
+    "nabe": "Kingsbridge",
+    "boro": "Bronx",
+    "lines": [
+      "1",
+      "4"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "216 W. 238th St. Northernmost Bronx soccer bar in the map. Good for post-Arthur Ave routing.",
+    "id": "import_18_1779966664895"
+  },
+  {
+    "name": "Clinton Hall Belmont",
+    "nabe": "Belmont",
+    "boro": "Bronx",
+    "lines": [
+      "B",
+      "D"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Italy",
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "601 E. 189th St. Near Arthur Avenue. Chain sports bar but in the heart of Italian Bronx — cultural surround matters.",
+    "id": "import_19_1779966664895"
+  },
+  {
+    "name": "Jersey Fan Hub",
+    "nabe": "Harrison",
+    "boro": "New Jersey",
+    "lines": [
+      "NJ"
+    ],
+    "type": "Fan Zone",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Sports Illustrated Stadium, Harrison NJ. PATH accessible from Lower Manhattan (NOT MetLife/NJ Transit route). Third official fan experience for NYNJ region. More community-rooted than Queens Fan Zone. PATH → Harrison stop.",
+    "id": "import_20_1779966664895"
+  },
+  {
+    "name": "NJ 21-County Community Fan Zones",
+    "nabe": "Statewide NJ",
+    "boro": "New Jersey",
+    "lines": [
+      "NJ"
+    ],
+    "type": "Fan Zone",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "$5M NJ investment in community fan zones across all 21 NJ counties. Individual site details pending. Spread of diaspora NJ communities often overlooked in NY-centric coverage.",
+    "id": "import_21_1779966664895"
+  },
+  {
+    "name": "Ralph's Sports Bar",
+    "nabe": "Dongan Hills",
+    "boro": "Staten Island",
+    "lines": [
+      "S"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "1571 Richmond Rd. Staten Island soccer destination. SI World Cup coverage is thinnest in all our research — this is it.",
+    "id": "import_22_1779966664895"
+  },
+  {
+    "name": "Kills Boro Brewing Company",
+    "nabe": "Staten Island",
+    "boro": "Staten Island",
+    "lines": [
+      "S"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Five Borough Winners Special ($26 deals) participant. SI craft beer + soccer. Staten Island community angle.",
+    "id": "import_23_1779966664895"
+  },
+  {
+    "name": "Rivercrest",
+    "nabe": "Astoria",
+    "boro": "Queens",
+    "lines": [
+      "N",
+      "W"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "Greece",
+      "Brazil",
+      "Italy",
+      "Egypt"
+    ],
+    "status": "confirmed",
+    "notes": "Astoria soccer bar. Confirmed in multiple independent sources. Greek, Brazilian diaspora. Pre-existing community.",
+    "id": "import_24_1779966664895"
+  },
+  {
+    "name": "Singlecut Beersmiths",
+    "nabe": "Astoria",
+    "boro": "Queens",
+    "lines": [
+      "N",
+      "W"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "Queens craft brewery with large screening space. Known to show soccer matches. Good post-Fan Zone spot.",
+    "id": "import_25_1779966664895"
+  },
+  {
+    "name": "Trestle",
+    "nabe": "Astoria",
+    "boro": "Queens",
+    "lines": [
+      "N",
+      "W"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "Woman-owned Astoria sports bar. Previously noted in research. Confirmed soccer-watching destination in our Astoria entry.",
+    "id": "import_26_1779966664895"
+  },
+  {
+    "name": "La Baraka",
+    "nabe": "Little Neck",
+    "boro": "Queens",
+    "lines": [
+      "LIRR"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "France",
+      "North Africa",
+      "Algeria"
+    ],
+    "status": "confirmed",
+    "notes": "Five Borough Winners Special participant. Little Neck Queens — far eastern Queens, underreported. North African/French diaspora community. Algeria plays France-adjacent matches.",
+    "id": "import_27_1779966664895"
+  },
+  {
+    "name": "Five Borough Winners Special Participants (citywide)",
+    "nabe": "Citywide",
+    "boro": "Queens",
+    "lines": [
+      "REG"
+    ],
+    "type": "Community",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "600 bars/restaurants enrolled in $26 dining deals program. Full list published at nyc.gov. Welcome World Rewards check-in program → points → merch → Final tickets. This is the master venue list. Pull and filter for Queens + Brooklyn for targeted GSG sites.",
+    "id": "import_28_1779966664895"
+  },
+  {
+    "name": "Dumbo Arch",
+    "nabe": "DUMBO",
+    "boro": "Brooklyn",
+    "lines": [
+      "A",
+      "C",
+      "F"
+    ],
+    "type": "Community",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "Historical outdoor screening location. Has hosted watch parties for major sporting events. Below the Manhattan Bridge overpass. Iconic visual backdrop.",
+    "id": "import_29_1779966664895"
+  },
+  {
+    "name": "Bryant Park",
+    "nabe": "Midtown",
+    "boro": "Manhattan",
+    "lines": [
+      "B",
+      "D",
+      "F",
+      "M"
+    ],
+    "type": "Community",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "Has historically screened major sporting events. Likely World Cup programming. Midtown crossroads — international fan congregation point.",
+    "id": "import_30_1779966664895"
+  },
+  {
+    "name": "Hudson Yards Back Yard",
+    "nabe": "Hudson Yards",
+    "boro": "Manhattan",
+    "lines": [
+      "7"
+    ],
+    "type": "Community",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "Outdoor events space. Has hosted large-scale screenings. 7 train terminus. Gateway to NJ stadium transport. Good pre-/post-match gathering point.",
+    "id": "import_31_1779966664895"
+  },
+  {
+    "name": "Brooklyn Bridge Park — Pier 1",
+    "nabe": "DUMBO / Brooklyn Heights",
+    "boro": "Brooklyn",
+    "lines": [
+      "A",
+      "C",
+      "F"
+    ],
+    "type": "Fan Zone",
+    "date": "Jun 13–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Official Brooklyn Fan Zone anchor. Full tournament duration June 13–Jul 19. Daily screenings with Manhattan skyline backdrop.",
+    "id": "import_32_1779966664895"
+  },
+  {
+    "name": "Bronx Terminal Market Fan Zone",
+    "nabe": "Highbridge",
+    "boro": "Bronx",
+    "lines": [
+      "4",
+      "B",
+      "D"
+    ],
+    "type": "Fan Zone",
+    "date": "Jun 13–14",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Official Bronx Fan Zone. Very short window — June 13 and 14 only. Adjacent to Yankee Stadium area. 4/B/D trains.",
+    "id": "import_33_1779966664895"
+  },
+  {
+    "name": "Smorgasburg Williamsburg",
+    "nabe": "Williamsburg",
+    "boro": "Brooklyn",
+    "lines": [
+      "L"
+    ],
+    "type": "Community",
+    "date": "Every Saturday Jun–Jul",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "tracking",
+    "notes": "Outdoor food market, Saturdays. Likely World Cup activation given tournament dates overlap. Brooklyn international food culture — 100+ vendors. Match days will draw crowd energy.",
+    "id": "import_34_1779966664895"
+  },
+  {
+    "name": "Naro",
+    "nabe": "Rockefeller Center",
+    "boro": "Manhattan",
+    "lines": [
+      "B",
+      "D",
+      "F",
+      "M"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Restaurant inside Rockefeller Center. Five Borough Winners Special participant. Embedded in the official Fan Village footprint. Indoor dining with Fan Village energy outside.",
+    "id": "import_35_1779966664895"
+  },
+  {
+    "name": "Morgan's Brooklyn",
+    "nabe": "Prospect Heights",
+    "boro": "Brooklyn",
+    "lines": [
+      "2",
+      "3",
+      "4"
+    ],
+    "type": "Watch Party",
+    "date": "Jun 11–Jul 19",
+    "flags": [
+      "All Nations"
+    ],
+    "status": "confirmed",
+    "notes": "Prospect Heights. Five Borough Winners Special participant. Adjacent to Crown Heights — Caribbean and African diaspora community. Cross-borough GSG subject.",
+    "id": "import_36_1779966664895"
+  }
+]

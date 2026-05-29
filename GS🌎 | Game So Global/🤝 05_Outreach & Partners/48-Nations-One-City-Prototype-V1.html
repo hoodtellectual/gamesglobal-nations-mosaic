@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>48 Nations One City — GAME SO GLOBAL</title>
+  <style>
+    /* ============================================================
+       BASE RESET & TOKENS
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:         #0A0A0A;
+      --surface:    #111111;
+      --surface2:   #1A1A1A;
+      --border:     #2A2A2A;
+
+      --gold:       #FFD700;
+      --gold-dim:   #B8960C;
+      --white:      #F0F0F0;
+      --green:      #00E676;
+      --green-dim:  #00B359;
+      --red:        #FF3B30;
+      --accent:     #00C2FF;
+
+      --text:       #F0F0F0;
+      --text-muted: #888888;
+      --text-dim:   #555555;
+
+      --radius:     4px;
+      --radius-lg:  8px;
+
+      --font: "Helvetica Neue", "Arial", "Liberation Sans", sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    section { padding: 64px 0; }
+    section + section { border-top: 1px solid var(--border); }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(24px, 6vw, 36px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 32px;
+    }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    #hero {
+      padding: 80px 0 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 48px 48px;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green);
+      border: 1px solid var(--green-dim);
+      padding: 4px 12px;
+      border-radius: 2px;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .hero-title {
+      font-size: clamp(40px, 12vw, 80px);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 0.95;
+      color: var(--white);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .hero-title span { color: var(--gold); display: block; }
+
+    .hero-subtitle {
+      font-size: clamp(16px, 3.5vw, 20px);
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 auto 16px;
+      position: relative;
+    }
+
+    .hero-tagline {
+      font-size: clamp(13px, 3vw, 15px);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 48px;
+      position: relative;
+    }
+
+    .campaign-stats {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .stat-block { text-align: center; }
+
+    .stat-number {
+      font-size: clamp(28px, 7vw, 44px);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+
+    .stat-number.gold  { color: var(--gold); }
+    .stat-number.green { color: var(--green); }
+
+    .stat-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .progress-wrap {
+      position: relative;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .progress-track {
+      height: 8px;
+      background: var(--surface2);
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--green-dim), var(--green));
+      border-radius: 4px;
+      transition: width 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .progress-labels {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .progress-labels strong { color: var(--green); font-weight: 700; }
+
+    /* ============================================================
+       HOW IT WORKS
+    ============================================================ */
+    #how-it-works .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+    }
+
+    .step-number {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .step-icon { font-size: 28px; margin-bottom: 12px; line-height: 1; }
+
+    .step-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 8px;
+    }
+
+    .step-desc { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+
+    /* ============================================================
+       DONATION TIERS
+    ============================================================ */
+    #tiers .tier-grid { display: grid; gap: 12px; }
+
+    .tier-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+      position: relative;
+    }
+
+    .tier-card:hover  { border-color: var(--accent); background: #141414; }
+    .tier-card.selected { border-color: var(--gold); background: rgba(255,215,0,0.06); }
+    .tier-card.popular  { border-color: var(--gold-dim); }
+
+    .popular-badge {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--gold);
+      color: #000;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 2px 10px;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+
+    .tier-dot {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 3px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 900;
+      color: var(--text-muted);
+      transition: border-color 0.15s, color 0.15s;
+    }
+
+    .tier-card.selected .tier-dot {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(255,215,0,0.1);
+    }
+
+    .tier-info { flex: 1; }
+
+    .tier-name {
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+
+    .tier-desc { font-size: 12px; color: var(--text-muted); }
+
+    .tier-price { text-align: right; flex-shrink: 0; }
+
+    .tier-amount { font-size: 22px; font-weight: 900; color: var(--white); line-height: 1; }
+
+    .tier-votes {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      letter-spacing: 0.05em;
+      text-align: right;
+    }
+
+    /* ============================================================
+       LEADERBOARD
+    ============================================================ */
+    #leaderboard .board-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .live-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+
+    .live-dot::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      background: var(--red);
+      border-radius: 50%;
+      animation: pulse 1.6s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: 0.4; transform: scale(1.4); }
+    }
+
+    .nation-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      margin-bottom: 8px;
+      display: grid;
+      grid-template-columns: 28px 28px 1fr auto;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .nation-row:hover { border-color: var(--accent); background: #141414; }
+
+    .nation-row.rank-gold  { border-left: 3px solid var(--gold); }
+    .nation-row.rank-white { border-left: 3px solid #555; }
+    .nation-row.rank-green { border-left: 3px solid var(--green-dim); }
+
+    .rank-num { font-size: 12px; font-weight: 900; color: var(--text-dim); text-align: center; }
+    .nation-row.rank-gold .rank-num { color: var(--gold); }
+
+    .nation-flag { font-size: 22px; line-height: 1; text-align: center; }
+
+    .nation-info { min-width: 0; }
+
+    .nation-name {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nation-bar-wrap { height: 4px; background: var(--surface2); border-radius: 2px; margin-top: 6px; overflow: hidden; }
+    .nation-bar { height: 100%; border-radius: 2px; transition: width 0.8s ease; }
+
+    .rank-gold  .nation-bar { background: var(--gold); }
+    .rank-white .nation-bar { background: #888; }
+    .rank-green .nation-bar { background: var(--green); }
+
+    .nation-meta { text-align: right; flex-shrink: 0; }
+
+    .nation-votes { font-size: 16px; font-weight: 900; color: var(--white); line-height: 1; }
+    .nation-votes-label { font-size: 10px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.08em; }
+
+    .reward-badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 2px;
+      white-space: nowrap;
+      margin-top: 4px;
+      display: inline-block;
+    }
+
+    .badge-film  { background: rgba(255,215,0,0.15); color: var(--gold); border: 1px solid var(--gold-dim); }
+    .badge-photo { background: rgba(0,198,255,0.12); color: var(--accent); border: 1px solid #005e7a; }
+    .badge-page  { background: rgba(0,230,118,0.1);  color: var(--green); border: 1px solid var(--green-dim); }
+
+    /* ============================================================
+       PRIZE TIERS
+    ============================================================ */
+    #prizes .prize-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .prize-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+    }
+
+    .prize-medal { font-size: 36px; margin-bottom: 12px; line-height: 1; }
+
+    .prize-tier-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .prize-card:nth-child(1) .prize-tier-label { color: var(--gold); }
+    .prize-card:nth-child(2) .prize-tier-label { color: var(--accent); }
+    .prize-card:nth-child(3) .prize-tier-label { color: var(--green); }
+
+    .prize-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .prize-perks { list-style: none; }
+
+    .prize-perks li {
+      font-size: 13px;
+      color: var(--text-muted);
+      padding: 5px 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .prize-perks li::before { content: "->"; color: var(--text-dim); flex-shrink: 0; margin-top: 1px; }
+
+    /* ============================================================
+       VOTE / DONATE CTA
+    ============================================================ */
+    #vote { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .vote-form {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+    }
+
+    .form-group { margin-bottom: 24px; }
+
+    .form-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    select {
+      width: 100%;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--white);
+      font-family: var(--font);
+      font-size: 15px;
+      font-weight: 700;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+
+    select:focus { outline: none; border-color: var(--accent); }
+
+    .tier-radio-group {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+
+    @media (max-width: 500px) {
+      .tier-radio-group { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .tier-radio-label {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 12px 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+      text-align: center;
+    }
+
+    .tier-radio-label:hover  { border-color: var(--accent); }
+    .tier-radio-label.active { border-color: var(--gold); background: rgba(255,215,0,0.08); }
+
+    .tier-radio-label input[type="radio"] { display: none; }
+
+    .tier-radio-price  { font-size: 16px; font-weight: 900; color: var(--white); line-height: 1; }
+    .tier-radio-votes  { font-size: 10px; font-weight: 700; color: var(--green); letter-spacing: 0.05em; }
+    .tier-radio-name   { font-size: 9px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.3; }
+
+    .vote-calc {
+      background: rgba(0,230,118,0.06);
+      border: 1px solid rgba(0,230,118,0.2);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .vote-calc-number {
+      font-size: clamp(28px, 8vw, 44px);
+      font-weight: 900;
+      color: var(--green);
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+
+    .vote-calc-text { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
+    .vote-calc-text strong { color: var(--white); font-weight: 700; }
+
+    .btn-vote {
+      display: block;
+      width: 100%;
+      padding: 18px 24px;
+      background: var(--gold);
+      color: #000;
+      font-family: var(--font);
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-align: center;
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background 0.15s, transform 0.1s;
+      margin-bottom: 12px;
+    }
+
+    .btn-vote:hover   { background: #FFE033; transform: translateY(-1px); }
+    .btn-vote:active  { transform: translateY(0); }
+
+    .powered-by {
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-dim);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-overlay.open { display: flex; }
+
+    .modal-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      max-width: 380px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .modal-icon { font-size: 48px; margin-bottom: 16px; }
+
+    .modal-title {
+      font-size: 22px;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .modal-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .btn-close-modal {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--white);
+      font-family: var(--font);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 12px 24px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+
+    .btn-close-modal:hover { border-color: var(--accent); }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer { padding: 48px 0; border-top: 1px solid var(--border); text-align: center; }
+
+    .footer-wordmark {
+      font-size: clamp(20px, 5vw, 28px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .footer-meta { font-size: 13px; color: var(--text-muted); line-height: 2; }
+    .footer-meta strong { color: var(--text); }
+
+    .footer-divider { width: 40px; height: 2px; background: var(--gold); margin: 20px auto; border-radius: 1px; }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #444; }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-eyebrow">Live Campaign &middot; Queens, New York</div>
+    <h1 class="hero-title">
+      48 Nations<br />
+      <span>One City</span>
+    </h1>
+    <p class="hero-subtitle">The World Cup already lives here. Help us document it.</p>
+    <p class="hero-tagline">Your vote is your donation. Your donation is your voice.</p>
+
+    <div class="campaign-stats">
+      <div class="stat-block">
+        <div class="stat-number gold">$8,450</div>
+        <div class="stat-label">Raised of $26,000</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-number green" id="days-remaining">--</div>
+        <div class="stat-label">Days Remaining</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-number" style="color:var(--accent);">7,938</div>
+        <div class="stat-label">Total Votes Cast</div>
+      </div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="progress-labels">
+        <span><strong>$8,450 raised</strong></span>
+        <span>Goal: $26,000</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- HOW IT WORKS -->
+<section id="how-it-works">
+  <div class="container">
+    <div class="section-label">The Process</div>
+    <h2 class="section-title">How It Works</h2>
+    <div class="steps">
+
+      <div class="step-card">
+        <div class="step-number">Step 01</div>
+        <div class="step-icon">&#127758;</div>
+        <div class="step-title">Choose Your Nation</div>
+        <p class="step-desc">Select the community whose story matters most to you &mdash; the diaspora, the block, the culture that calls Queens home.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">Step 02</div>
+        <div class="step-icon">&#128499;</div>
+        <div class="step-title">Cast Your Vote</div>
+        <p class="step-desc">Every dollar you donate becomes votes. More votes = more weight in The Archive Race. The deadline is real.</p>
+      </div>
+
+      <div class="step-card">
+        <div class="step-number">Step 03</div>
+        <div class="step-icon">&#127916;</div>
+        <div class="step-title">Top Nations Get Documented</div>
+        <p class="step-desc">When the final whistle blows, the archive locks. Top communities earn short films, photo sequences, and a permanent record.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- DONATION TIERS -->
+<section id="tiers">
+  <div class="container">
+    <div class="section-label">Fare Options</div>
+    <h2 class="section-title">Choose Your Stop</h2>
+    <div class="tier-grid">
+
+      <div class="tier-card" data-tier="7" data-votes="1" onclick="selectTierCard(this)">
+        <div class="tier-dot">L</div>
+        <div class="tier-info">
+          <div class="tier-name">Local Stop</div>
+          <div class="tier-desc">Entry-level voice &mdash; you're in the archive</div>
+        </div>
+        <div class="tier-price">
+          <div class="tier-amount">$7</div>
+          <div class="tier-votes">1 Vote</div>
+        </div>
+      </div>
+
+      <div class="tier-card popular selected" data-tier="26" data-votes="3" onclick="selectTierCard(this)">
+        <div class="popular-badge">&#11088; Most Popular</div>
+        <div class="tier-dot">E</div>
+        <div class="tier-info">
+          <div class="tier-name">Express Stop</div>
+          <div class="tier-desc">Best value &middot; most donors choose this</div>
+        </div>
+        <div class="tier-price">
+          <div class="tier-amount">$26</div>
+          <div class="tier-votes">3 Votes</div>
+        </div>
+      </div>
+
+      <div class="tier-card" data-tier="75" data-votes="10" onclick="selectTierCard(this)">
+        <div class="tier-dot">B</div>
+        <div class="tier-info">
+          <div class="tier-name">Borough Stop</div>
+          <div class="tier-desc">Real weight &mdash; put your community on the map</div>
+        </div>
+        <div class="tier-price">
+          <div class="tier-amount">$75</div>
+          <div class="tier-votes">10 Votes</div>
+        </div>
+      </div>
+
+      <div class="tier-card" data-tier="150" data-votes="25" onclick="selectTierCard(this)">
+        <div class="tier-dot">C</div>
+        <div class="tier-info">
+          <div class="tier-name">City Stop</div>
+          <div class="tier-desc">Serious support for a story that deserves telling</div>
+        </div>
+        <div class="tier-price">
+          <div class="tier-amount">$150</div>
+          <div class="tier-votes">25 Votes</div>
+        </div>
+      </div>
+
+      <div class="tier-card" data-tier="300" data-votes="60" onclick="selectTierCard(this)">
+        <div class="tier-dot">F</div>
+        <div class="tier-info">
+          <div class="tier-name">Flagship</div>
+          <div class="tier-desc">Country Captain status &mdash; credited in the film</div>
+        </div>
+        <div class="tier-price">
+          <div class="tier-amount">$300</div>
+          <div class="tier-votes">60 Votes</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- LEADERBOARD -->
+<section id="leaderboard">
+  <div class="container">
+    <div class="board-header">
+      <div>
+        <div class="section-label">The Archive Race</div>
+        <h2 class="section-title" style="margin-bottom:0;">Live Leaderboard</h2>
+      </div>
+      <div class="live-dot">Live</div>
+    </div>
+    <div id="leaderboard-list"></div>
+  </div>
+</section>
+
+
+<!-- PRIZE TIERS -->
+<section id="prizes">
+  <div class="container">
+    <div class="section-label">What Your Vote Wins</div>
+    <h2 class="section-title">Prize Tiers</h2>
+    <div class="prize-grid">
+
+      <div class="prize-card">
+        <div class="prize-medal">&#127945;</div>
+        <div class="prize-tier-label">Top 10 Nations</div>
+        <div class="prize-title">Short Documentary Film</div>
+        <ul class="prize-perks">
+          <li>Dedicated short documentary (8&ndash;15 min)</li>
+          <li>Permanent archive page</li>
+          <li>Screening event invitation</li>
+          <li>Community credited in titles</li>
+        </ul>
+      </div>
+
+      <div class="prize-card">
+        <div class="prize-medal">&#127946;</div>
+        <div class="prize-tier-label">Nations 11&ndash;15</div>
+        <div class="prize-title">Photo Sequence</div>
+        <ul class="prize-perks">
+          <li>20+ image photo essay</li>
+          <li>Archive page on final site</li>
+          <li>Listening event inclusion</li>
+          <li>Community story on record</li>
+        </ul>
+      </div>
+
+      <div class="prize-card">
+        <div class="prize-medal">&#127947;</div>
+        <div class="prize-tier-label">Nations 16&ndash;48</div>
+        <div class="prize-title">Community Archive Page</div>
+        <ul class="prize-perks">
+          <li>Full archive page</li>
+          <li>Listed in final film credits</li>
+          <li>Listening event inclusion</li>
+          <li>Voice in the permanent record</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- VOTE / DONATE CTA -->
+<section id="vote">
+  <div class="container">
+    <div class="section-label">Take Action</div>
+    <h2 class="section-title">Cast Your Vote</h2>
+
+    <div class="vote-form">
+
+      <div class="form-group">
+        <label class="form-label" for="nation-select">Select Your Nation</label>
+        <select id="nation-select" onchange="updateVoteCalc()">
+          <option value="">&#8212; Choose a community &#8212;</option>
+          <option value="Haiti">&#127477;&#127481; Haiti</option>
+          <option value="Ecuador">&#127466;&#127464; Ecuador</option>
+          <option value="Senegal">&#127480;&#127475; Senegal</option>
+          <option value="Mexico">&#127474;&#127485; Mexico</option>
+          <option value="Brazil">&#127463;&#127479; Brazil</option>
+          <option value="Jamaica">&#127471;&#127474; Jamaica</option>
+          <option value="Colombia">&#127464;&#127476; Colombia</option>
+          <option value="Nigeria">&#127475;&#127468; Nigeria</option>
+          <option value="Ghana">&#127468;&#127469; Ghana</option>
+          <option value="Puerto Rico">&#127477;&#127479; Puerto Rico</option>
+          <option value="Trinidad &amp; Tobago">&#127481;&#127481; Trinidad &amp; Tobago</option>
+          <option value="Japan">&#127471;&#127477; Japan</option>
+          <option value="Argentina">&#127462;&#127479; Argentina</option>
+          <option value="South Korea">&#127472;&#127479; South Korea</option>
+          <option value="Guyana">&#127468;&#127486; Guyana</option>
+          <option value="India">&#127470;&#127475; India</option>
+          <option value="Panama">&#127477;&#127462; Panama</option>
+          <option value="Uruguay">&#127482;&#127486; Uruguay</option>
+          <option value="Portugal">&#127477;&#127481; Portugal</option>
+          <option value="Morocco">&#127474;&#127462; Morocco</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Choose Your Tier</label>
+        <div class="tier-radio-group" id="tier-radio-group">
+
+          <label class="tier-radio-label" onclick="selectTierRadio(this, 7, 1)">
+            <input type="radio" name="tier" value="7" />
+            <span class="tier-radio-price">$7</span>
+            <span class="tier-radio-votes">1 vote</span>
+            <span class="tier-radio-name">Local Stop</span>
+          </label>
+
+          <label class="tier-radio-label active" onclick="selectTierRadio(this, 26, 3)">
+            <input type="radio" name="tier" value="26" checked />
+            <span class="tier-radio-price">$26</span>
+            <span class="tier-radio-votes">3 votes</span>
+            <span class="tier-radio-name">Express Stop</span>
+          </label>
+
+          <label class="tier-radio-label" onclick="selectTierRadio(this, 75, 10)">
+            <input type="radio" name="tier" value="75" />
+            <span class="tier-radio-price">$75</span>
+            <span class="tier-radio-votes">10 votes</span>
+            <span class="tier-radio-name">Borough Stop</span>
+          </label>
+
+          <label class="tier-radio-label" onclick="selectTierRadio(this, 150, 25)">
+            <input type="radio" name="tier" value="150" />
+            <span class="tier-radio-price">$150</span>
+            <span class="tier-radio-votes">25 votes</span>
+            <span class="tier-radio-name">City Stop</span>
+          </label>
+
+          <label class="tier-radio-label" onclick="selectTierRadio(this, 300, 60)">
+            <input type="radio" name="tier" value="300" />
+            <span class="tier-radio-price">$300</span>
+            <span class="tier-radio-votes">60 votes</span>
+            <span class="tier-radio-name">Flagship</span>
+          </label>
+
+        </div>
+      </div>
+
+      <div class="vote-calc" id="vote-calc">
+        <div class="vote-calc-number" id="calc-votes">3</div>
+        <div class="vote-calc-text">
+          votes for <strong id="calc-nation">your chosen nation</strong>
+        </div>
+      </div>
+
+      <button class="btn-vote" onclick="openModal()">&#8679; CAST YOUR VOTE</button>
+      <div class="powered-by">Powered by Spotfund &nbsp;&middot;&nbsp; 0% platform fees</div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-wordmark">GAME SO GLOBAL</div>
+    <div class="footer-divider"></div>
+    <div class="footer-meta">
+      <div>Queens, New York &nbsp;&middot;&nbsp; A living archive of the world's game</div>
+      <div><strong>Director:</strong> Ernest Estim&#233;</div>
+      <div><strong>Production Window:</strong> June 11 &ndash; July 19, 2026</div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeModalOutside(event)">
+  <div class="modal-box">
+    <div class="modal-icon">&#127916;</div>
+    <div class="modal-title">Vote Counted</div>
+    <div class="modal-text" id="modal-body">
+      In the live platform, you'd be redirected to Spotfund to complete your donation. This is a prototype.
+    </div>
+    <button class="btn-close-modal" onclick="closeModal()">Back to Campaign</button>
+  </div>
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script>
+  /* ─────────────────────────────────────────────────────────
+     DATA
+  ───────────────────────────────────────────────────────── */
+  var NATIONS = [
+    { flag: "🇭🇹", name: "Haiti",              votes: 847 },
+    { flag: "🇪🇨", name: "Ecuador",            votes: 791 },
+    { flag: "🇸🇳", name: "Senegal",            votes: 756 },
+    { flag: "🇲🇽", name: "Mexico",             votes: 698 },
+    { flag: "🇧🇷", name: "Brazil",             votes: 643 },
+    { flag: "🇯🇲", name: "Jamaica",            votes: 589 },
+    { flag: "🇨🇴", name: "Colombia",           votes: 534 },
+    { flag: "🇳🇬", name: "Nigeria",            votes: 478 },
+    { flag: "🇬🇭", name: "Ghana",              votes: 423 },
+    { flag: "🇵🇷", name: "Puerto Rico",        votes: 401 },
+    { flag: "🇹🇹", name: "Trinidad & Tobago",  votes: 378 },
+    { flag: "🇯🇵", name: "Japan",              votes: 334 },
+    { flag: "🇦🇷", name: "Argentina",          votes: 312 },
+    { flag: "🇰🇷", name: "South Korea",        votes: 289 },
+    { flag: "🇬🇾", name: "Guyana",             votes: 267 },
+    { flag: "🇮🇳", name: "India",              votes: 245 },
+    { flag: "🇵🇦", name: "Panama",             votes: 223 },
+    { flag: "🇺🇾", name: "Uruguay",            votes: 198 },
+    { flag: "🇵🇹", name: "Portugal",           votes: 187 },
+    { flag: "🇲🇦", name: "Morocco",            votes: 165 },
+  ];
+
+  var MAX_VOTES = 847; // Haiti — top nation
+  var END_DATE  = new Date("2026-07-19T23:59:59");
+
+  // State
+  var selectedTierAmount = 26;
+  var selectedTierVotes  = 3;
+
+  /* ─────────────────────────────────────────────────────────
+     DAYS REMAINING
+  ───────────────────────────────────────────────────────── */
+  function updateDaysRemaining() {
+    var now  = new Date();
+    var diff = END_DATE - now;
+    var days = Math.max(0, Math.ceil(diff / (1000 * 60 * 60 * 24)));
+    document.getElementById("days-remaining").textContent = days;
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     PROGRESS BAR
+  ───────────────────────────────────────────────────────── */
+  function animateProgressBar() {
+    var raised = 8450;
+    var goal   = 26000;
+    var pct    = Math.min(100, (raised / goal) * 100);
+    setTimeout(function () {
+      document.getElementById("progress-fill").style.width = pct.toFixed(2) + "%";
+    }, 120);
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     LEADERBOARD
+  ───────────────────────────────────────────────────────── */
+  function getBadge(rank) {
+    if (rank <= 10) return '<span class="reward-badge badge-film">🎬 Short Film</span>';
+    if (rank <= 15) return '<span class="reward-badge badge-photo">📸 Photo Sequence</span>';
+    return '<span class="reward-badge badge-page">📁 Community Page</span>';
+  }
+
+  function getRankClass(rank) {
+    if (rank <= 10) return "rank-gold";
+    if (rank <= 15) return "rank-white";
+    return "rank-green";
+  }
+
+  function renderLeaderboard() {
+    var list = document.getElementById("leaderboard-list");
+    list.innerHTML = "";
+
+    for (var i = 0; i < NATIONS.length; i++) {
+      var nation    = NATIONS[i];
+      var rank      = i + 1;
+      var rankClass = getRankClass(rank);
+      var barPct    = Math.round((nation.votes / MAX_VOTES) * 100);
+      var badge     = getBadge(rank);
+
+      var row = document.createElement("div");
+      row.className         = "nation-row " + rankClass;
+      row.dataset.nation    = nation.name;
+      row.setAttribute("role", "button");
+      row.setAttribute("tabindex", "0");
+      row.setAttribute("aria-label", "Select " + nation.name);
+
+      row.innerHTML =
+        '<div class="rank-num">' + rank + '</div>' +
+        '<div class="nation-flag">' + nation.flag + '</div>' +
+        '<div class="nation-info">' +
+          '<div class="nation-name">' + nation.name + '</div>' +
+          '<div class="nation-bar-wrap">' +
+            '<div class="nation-bar" style="width:' + barPct + '%"></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="nation-meta">' +
+          '<div class="nation-votes">' + nation.votes.toLocaleString() + '</div>' +
+          '<div class="nation-votes-label">votes</div>' +
+          badge +
+        '</div>';
+
+      (function(n) {
+        row.addEventListener("click", function () { selectNationInForm(n); });
+        row.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") selectNationInForm(n);
+        });
+      })(nation.name);
+
+      list.appendChild(row);
+    }
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     VOTE CALCULATION
+  ───────────────────────────────────────────────────────── */
+  function updateVoteCalc() {
+    var nationSelect = document.getElementById("nation-select");
+    var nation       = nationSelect.value || "your chosen nation";
+    document.getElementById("calc-votes").textContent = selectedTierVotes;
+    document.getElementById("calc-nation").textContent = nation;
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     TIER SELECTION — Tiers section
+  ───────────────────────────────────────────────────────── */
+  function selectTierCard(card) {
+    var cards = document.querySelectorAll(".tier-card");
+    for (var i = 0; i < cards.length; i++) { cards[i].classList.remove("selected"); }
+    card.classList.add("selected");
+
+    selectedTierAmount = parseInt(card.dataset.tier, 10);
+    selectedTierVotes  = parseInt(card.dataset.votes, 10);
+
+    syncTierRadioToAmount(selectedTierAmount);
+    updateVoteCalc();
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     TIER SELECTION — Vote form radios
+  ───────────────────────────────────────────────────────── */
+  function selectTierRadio(label, amount, votes) {
+    var labels = document.querySelectorAll(".tier-radio-label");
+    for (var i = 0; i < labels.length; i++) { labels[i].classList.remove("active"); }
+    label.classList.add("active");
+
+    selectedTierAmount = amount;
+    selectedTierVotes  = votes;
+    updateVoteCalc();
+  }
+
+  function syncTierRadioToAmount(amount) {
+    var labels = document.querySelectorAll(".tier-radio-label");
+    for (var i = 0; i < labels.length; i++) {
+      labels[i].classList.remove("active");
+      var radio = labels[i].querySelector("input[type='radio']");
+      if (radio && parseInt(radio.value, 10) === amount) {
+        labels[i].classList.add("active");
+        radio.checked = true;
+      }
+    }
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     NATION SELECTION FROM LEADERBOARD
+  ───────────────────────────────────────────────────────── */
+  function selectNationInForm(nationName) {
+    var select = document.getElementById("nation-select");
+    for (var i = 0; i < select.options.length; i++) {
+      if (select.options[i].value === nationName) {
+        select.selectedIndex = i;
+        break;
+      }
+    }
+    updateVoteCalc();
+    document.getElementById("vote").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  /* ─────────────────────────────────────────────────────────
+     MODAL
+  ───────────────────────────────────────────────────────── */
+  function openModal() {
+    var nation = document.getElementById("nation-select").value || "your chosen nation";
+    var plural = selectedTierVotes !== 1 ? "s" : "";
+    document.getElementById("modal-body").innerHTML =
+      "In the live platform, you'd be redirected to Spotfund to complete your <strong>$" +
+      selectedTierAmount + "</strong> donation &mdash; casting <strong>" +
+      selectedTierVotes + " vote" + plural + "</strong> for <strong>" +
+      nation + "</strong>.<br><br>This is a prototype. The real platform is coming.";
+    document.getElementById("modal").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal() {
+    document.getElementById("modal").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  function closeModalOutside(e) {
+    if (e.target === document.getElementById("modal")) closeModal();
+  }
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeModal();
+  });
+
+  /* ─────────────────────────────────────────────────────────
+     INIT
+  ───────────────────────────────────────────────────────── */
+  document.addEventListener("DOMContentLoaded", function () {
+    updateDaysRemaining();
+    animateProgressBar();
+    renderLeaderboard();
+    updateVoteCalc();
+  });
+</script>
+
+</body>
+</html>
