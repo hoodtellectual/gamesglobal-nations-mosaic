@@ -17,11 +17,17 @@
 
 - [x] Build `scripts/validate-nations-mosaic.js`.
 - [x] Validate all three style explorations.
-- [ ] Pick primary lane for production draft.
-- [ ] Generate `assets/mosaics/nations/exports/nations-mosaic-draft.svg`.
-- [ ] Generate coverage report for the draft.
+- [x] Pick primary lane for production draft.
+- [x] Generate `assets/mosaics/nations/exports/nations-mosaic-draft.svg`.
+- [x] Generate coverage report for the draft.
 - [ ] Render/check visual output at desktop and social crop sizes.
 
 ## Current Recommendation
 
 Use `subway-ceramic-grid` as the primary lane, with selected cleanliness from `station-name-frieze`. Keep `flag-quilt-letterfield` as the audit/control proof that all 48 flags can be shown plainly.
+
+Current evidence:
+
+- `scripts/generate-nations-mosaic-draft.js` now generates the validator-compatible draft and a standalone self-contained SVG.
+- `assets/mosaics/nations/reports/nations-mosaic-draft.coverage.json` passes.
+- The remaining blocker is visual QA, not data coverage.

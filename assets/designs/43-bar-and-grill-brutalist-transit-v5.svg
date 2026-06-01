@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">43 Bar and Grill Brutalist Transit Identity Card V5</title>
+  <desc id="desc">Street Gold matchday card with Tunnel Black header, Energy Red alert badge, dominant black venue name, Purple 7 transit icon, and CL-02 Strong status.</desc>
+  <rect width="1080" height="1920" fill="#FFC530"/>
+
+  <rect x="0" y="0" width="1080" height="244" fill="#0A0A0A"/>
+  <rect x="58" y="64" width="568" height="108" fill="#FF3D30"/>
+  <text x="90" y="136" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="-1">MATCHDAY ALERT</text>
+
+  <circle cx="887" cy="118" r="80" fill="#B933AD"/>
+  <text x="887" y="151" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="106" font-weight="900">7</text>
+
+  <rect x="58" y="292" width="964" height="18" fill="#0A0A0A"/>
+
+  <g fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-weight="900">
+    <text x="58" y="505" font-size="194" letter-spacing="-7">43 BAR</text>
+    <text x="58" y="723" font-size="190" letter-spacing="-7">AND</text>
+    <text x="58" y="942" font-size="194" letter-spacing="-7">GRILL</text>
+  </g>
+
+  <rect x="58" y="1042" width="480" height="16" fill="#0A0A0A"/>
+  <text x="58" y="1136" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="1">SUNNYSIDE / QUEENS</text>
+
+  <rect x="58" y="1266" width="964" height="198" fill="#FF3D30"/>
+  <text x="96" y="1389" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="94" font-weight="900" letter-spacing="-2">CL-02 STRONG</text>
+
+  <rect x="58" y="1546" width="964" height="18" fill="#0A0A0A"/>
+  <rect x="58" y="1830" width="964" height="18" fill="#0A0A0A"/>
+</svg>

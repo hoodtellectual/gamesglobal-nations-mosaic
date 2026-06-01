@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Korea Republic Nation Badge Card</title>
+  <desc id="desc">Tunnel Black Game So Global nation card using data-driven color only: Energy Red identity block and verified nation flag badge.</desc>
+
+  <rect width="1080" height="1920" fill="#0A0A0A"/>
+
+  <rect x="58" y="70" width="622" height="118" fill="#FF3D30"/>
+  <text x="94" y="148" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-1">NATION BADGE</text>
+
+  <rect x="800" y="62" width="204" height="136" rx="0" fill="#FFFFFF"/>
+  <image x="816" y="78" width="172" height="104" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSItNzIgLTQ4IDE0NCA5NiI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTS03Mi00OHY5Nkg3MnYtOTZ6Ii8+PGcgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjQiPjxwYXRoIGQ9Ik0tMzQuOTQ2LTM3LjcyLTQ4LjI2LTE3Ljc1bTQuOTkyIDMuMzI4IDEzLjMxMy0xOS45N200Ljk5MiAzLjMyOS0xMy4zMTIgMTkuOTY5bTYzLjIzNiA0Mi4xNTcgNi4xMDEtOS4xNTJtMS4xMS0xLjY2NCA2LjEwMS05LjE1M200Ljk5MyAzLjMyOC02LjEwMiA5LjE1M20tMS4xMSAxLjY2NC02LjEwMSA5LjE1Mm00Ljk5MiAzLjMyOSA2LjEwMi05LjE1M20xLjExLTEuNjY0IDYuMS05LjE1M00tNDguMjU5IDE3Ljc1bDEzLjMxMyAxOS45N200Ljk5Mi0zLjMyOS02LjEwMi05LjE1Mm0tMS4xMDktMS42NjQtNi4xMDItOS4xNTNtNC45OTMtMy4zMjggMTMuMzEyIDE5Ljk3bTYzLjIzNi00Mi4xNTgtNi4xMDEtOS4xNTNtLTEuMTEtMS42NjQtNi4xMDEtOS4xNTJtNC45OTItMy4zMjggMTMuMzEzIDE5Ljk2OW00Ljk5Mi0zLjMyOC02LjEwMi05LjE1M20tMS4xMS0xLjY2NC02LjEtOS4xNTMiLz48L2c+PHBhdGggZmlsbD0iI2NkMmUzYSIgZD0iTTkuOTg1IDYuNjU2QTE4IDE4IDAgMSAxLTE5Ljk3LTEzLjMxM2EyNCAyNCAwIDEgMSAzOS45MzggMjYuNjI2Ii8+PHBhdGggZmlsbD0iIzAwNDdhMCIgZD0iTTAgMGExMiAxMiAwIDEgMSAxOS45NyAxMy4zMTMgMjQgMjQgMCAxIDEtMzkuOTQtMjYuNjI2QTEyIDEyIDAgMSAwIDAgMCIvPjwvc3ZnPg=="/>
+
+  <rect x="58" y="308" width="964" height="18" fill="#FFFFFF"/>
+
+  <g fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-weight="900">
+    <text x="58" y="620" font-size="184" letter-spacing="-7">KOREA</text>
+    <text x="58" y="800" font-size="184" letter-spacing="-7" textLength="964" lengthAdjust="spacingAndGlyphs">REPUBLIC</text>
+  </g>
+
+  <rect x="58" y="1186" width="548" height="16" fill="#FFFFFF"/>
+  <text x="58" y="1284" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="1">KOR / AFC</text>
+
+  <rect x="58" y="1422" width="842" height="148" fill="#FFFFFF"/>
+  <text x="96" y="1518" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-1">AFC QUALIFIER</text>
+
+  <rect x="58" y="1736" width="964" height="18" fill="#FFFFFF"/>
+  <text x="58" y="1818" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="2">48 NATIONS / ONE CITY</text>
+</svg>

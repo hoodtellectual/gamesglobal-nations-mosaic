@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">43 Bar and Grill Tunnel Black Golden Master</title>
+  <desc id="desc">Tunnel Black matchday card with Energy Red alert block, dominant Signal White venue typography, Purple 7 transit icon, and no decorative color.</desc>
+
+  <rect width="1080" height="1920" fill="#0A0A0A"/>
+
+  <rect x="0" y="0" width="1080" height="278" fill="#0A0A0A"/>
+  <rect x="58" y="70" width="664" height="118" fill="#FF3D30"/>
+  <text x="94" y="148" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-1">MATCHDAY ALERT</text>
+
+  <circle cx="900" cy="132" r="82" fill="#B933AD"/>
+  <text x="900" y="164" text-anchor="middle" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="108" font-weight="900">7</text>
+
+  <rect x="58" y="308" width="964" height="18" fill="#FFFFFF"/>
+
+  <g fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-weight="900">
+    <text x="58" y="545" font-size="222" letter-spacing="-9">43 BAR</text>
+    <text x="58" y="806" font-size="214" letter-spacing="-9">AND</text>
+    <text x="58" y="1068" font-size="222" letter-spacing="-9">GRILL</text>
+  </g>
+
+  <rect x="58" y="1186" width="548" height="16" fill="#FFFFFF"/>
+  <text x="58" y="1284" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="1">SUNNYSIDE / QUEENS</text>
+
+  <rect x="58" y="1422" width="668" height="148" fill="#FFFFFF"/>
+  <text x="96" y="1521" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-1">CL-02 STRONG</text>
+
+  <rect x="58" y="1736" width="964" height="18" fill="#FFFFFF"/>
+  <rect x="58" y="1830" width="964" height="18" fill="#FFFFFF"/>
+</svg>

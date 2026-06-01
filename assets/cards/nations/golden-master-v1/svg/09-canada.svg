@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+  <title id="title">Canada Nation Badge Card</title>
+  <desc id="desc">Tunnel Black Game So Global nation card using data-driven color only: Energy Red identity block and verified nation flag badge.</desc>
+
+  <rect width="1080" height="1920" fill="#0A0A0A"/>
+
+  <rect x="58" y="70" width="622" height="118" fill="#FF3D30"/>
+  <text x="94" y="148" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-1">NATION BADGE</text>
+
+  <rect x="800" y="62" width="204" height="136" rx="0" fill="#FFFFFF"/>
+  <image x="816" y="78" width="172" height="104" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjYwMCIgdmlld0JveD0iMCAwIDk2MDAgNDgwMCI+PHBhdGggZmlsbD0icmVkIiBkPSJNMCAwaDI0MDBsOTkgOTloNDYwMmw5OS05OWgyNDAwdjQ4MDBINzIwMGwtOTktOTlIMjQ5OWwtOTkgOTlIMHoiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjQwMCAwaDQ4MDB2NDgwMEgyNDAwem0yNDkwIDQ0MzAtNDUtODYzYTk1IDk1IDAgMCAxIDExMS05OGw4NTkgMTUxLTExNi0zMjBhNjUgNjUgMCAwIDEgMjAtNzNsOTQxLTc2Mi0yMTItOTlhNjUgNjUgMCAwIDEtMzQtNzlsMTg2LTU3Mi01NDIgMTE1YTY1IDY1IDAgMCAxLTczLTM4bC0xMDUtMjQ3LTQyMyA0NTRhNjUgNjUgMCAwIDEtMTExLTU3bDIwNC0xMDUyLTMyNyAxODlhNjUgNjUgMCAwIDEtOTEtMjdsLTMzMi02NTItMzMyIDY1MmE2NSA2NSAwIDAgMS05MSAyN2wtMzI3LTE4OSAyMDQgMTA1MmE2NSA2NSAwIDAgMS0xMTEgNTdsLTQyMy00NTQtMTA1IDI0N2E2NSA2NSAwIDAgMS03MyAzOGwtNTQyLTExNSAxODYgNTcyYTY1IDY1IDAgMCAxLTM0IDc5bC0yMTIgOTkgOTQxIDc2MmE2NSA2NSAwIDAgMSAyMCA3M2wtMTE2IDMyMCA4NTktMTUxYTk1IDk1IDAgMCAxIDExMSA5OGwtNDUgODYzeiIvPjwvc3ZnPg=="/>
+
+  <rect x="58" y="308" width="964" height="18" fill="#FFFFFF"/>
+
+  <g fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-weight="900">
+    <text x="58" y="700" font-size="220" letter-spacing="-7">CANADA</text>
+  </g>
+
+  <rect x="58" y="1186" width="548" height="16" fill="#FFFFFF"/>
+  <text x="58" y="1284" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="1">CAN / CONCACAF</text>
+
+  <rect x="58" y="1422" width="842" height="148" fill="#FFFFFF"/>
+  <text x="96" y="1518" fill="#0A0A0A" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="58" font-weight="900" letter-spacing="-1">HOST NATION</text>
+
+  <rect x="58" y="1736" width="964" height="18" fill="#FFFFFF"/>
+  <text x="58" y="1818" fill="#FFFFFF" font-family="Helvetica Neue, Helvetica, Arial Black, Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="2">48 NATIONS / ONE CITY</text>
+</svg>

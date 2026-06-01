@@ -41,7 +41,8 @@ Current verified state:
 - 48 normalized SVGs generated
 - mosaic tile coverage validator exists
 - all three style explorations pass coverage validation
-- visual export still blocked until a generator-backed production draft is created and validated
+- generator-backed production draft now exists and passes coverage validation
+- visual export is still blocked pending desktop/social crop QA and final design approval
 
 ## Important Reference Docs
 
@@ -114,9 +115,16 @@ Existing passing reports:
 
 ## Next Co-Work Task
 
-Promote `subway-ceramic-grid` into a generated production draft that writes:
+The `subway-ceramic-grid` lane has been promoted into a generated production draft that writes:
 
 - `assets/mosaics/nations/exports/nations-mosaic-draft.svg`
 - `assets/mosaics/nations/reports/nations-mosaic-draft.coverage.json`
 
-Keep final visual export blocked until validation passes.
+Current evidence:
+
+- `scripts/generate-nations-mosaic-draft.js`
+- `assets/mosaics/nations/exports/nations-mosaic-draft.svg`
+- `assets/mosaics/nations/exports/nations-mosaic-draft-standalone.svg`
+- `assets/mosaics/nations/reports/nations-mosaic-draft.coverage.json`
+
+Keep final visual export blocked until rendered visual QA passes at desktop and social crop sizes.
