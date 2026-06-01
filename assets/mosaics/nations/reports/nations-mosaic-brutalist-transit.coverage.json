@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-06-01T03:18:50.383Z",
+  "svg": "assets/mosaics/nations/exports/nations-mosaic-brutalist-transit.svg",
+  "data_source": "data/worldcup_2026_48_nations.json",
+  "passed": true,
+  "checks": {
+    "data": {
+      "nation_count": 48,
+      "haiti_present": true,
+      "duplicate_names": [],
+      "duplicate_slugs": [],
+      "missing_flag_assets": [],
+      "missing_flag_files": []
+    },
+    "svg": {
+      "image_href_count": 96,
+      "normalized_flag_reference_count": 48,
+      "unique_normalized_flag_reference_count": 48,
+      "covered_nation_count": 48,
+      "missing_nations": [],
+      "unrecognized_flag_assets": [],
+      "unresolved_flag_files": []
+    }
+  },
+  "failures": []
+}

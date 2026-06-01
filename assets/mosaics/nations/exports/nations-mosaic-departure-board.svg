@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="3000" viewBox="0 0 1800 3000" role="img" aria-labelledby="title desc">
+  <title id="title">Game So Global - 48 Nations Departure Board</title>
+  <desc id="desc">A brutalist transit departure board listing all 48 World Cup 2026 nations by confederation.</desc>
+  <!-- Generated: 2026-06-01T02:09:50.751Z -->
+  <style>
+    .display { font-family: "Helvetica Neue", Helvetica, "Arial Black", Arial, sans-serif; font-weight: 900; }
+    .mono { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 900; }
+  </style>
+
+  <rect width="1800" height="3000" fill="#0A0A0A"/>
+  <rect x="42" y="42" width="1716" height="2916" fill="none" stroke="#FFC53D" stroke-width="18"/>
+
+  <rect x="76" y="76" width="1648" height="500" fill="#FFC53D"/>
+  <rect x="76" y="76" width="1648" height="116" fill="#0A0A0A"/>
+  <circle cx="149" cy="141" r="37" fill="#B933AD"/>
+<text x="149" y="158.76" text-anchor="middle" class="display" font-size="53" fill="#FFFFFF">7</text>
+  <text x="214" y="160" class="display" font-size="50" letter-spacing="2.2" fill="#FFC53D">QUEENS MATCHDAY BOARD</text>
+  <text x="1684" y="158" class="display" font-size="30" letter-spacing="1.4" fill="#FFFFFF" text-anchor="end">PUBLIC ARCHIVE / V2</text>
+
+  <text x="104" y="362" class="display" font-size="162" fill="#0A0A0A">48 NATIONS</text>
+  <text x="108" y="500" class="display" font-size="56" letter-spacing="2" fill="#0A0A0A">PLATFORM MANIFEST / ONE CITY</text>
+
+  <rect x="76" y="576" width="1648" height="92" fill="#FF3D30"/>
+  <text x="108" y="636" class="display" font-size="48" letter-spacing="1.8" fill="#0A0A0A">MATCHDAY SYSTEM ACTIVE</text>
+  <text x="1692" y="634" class="display" font-size="25" letter-spacing="1" fill="#0A0A0A" text-anchor="end">NO CTA / NO CLUTTER</text>
+
+<g id="lane-concacaf">
+    <rect x="86" y="710" width="728" height="396" fill="#FFC53D"/>
+    <rect x="96" y="720" width="708" height="376" fill="#0A0A0A"/>
+    <rect x="96" y="720" width="708" height="56" fill="#FFC53D"/>
+    <text x="114" y="759" class="display" font-size="30" fill="#0A0A0A">CONCACAF</text>
+    <text x="786" y="759" class="display" font-size="30" fill="#0A0A0A" text-anchor="end">06</text>
+<rect x="96" y="778" width="708" height="36" fill="#171717"/>
+<text x="114" y="806" class="mono" font-size="28" fill="#FFC53D">CAN</text>
+<text x="212" y="806" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">CANADA</text>
+<text x="786" y="806" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">01</text>
+<rect x="96" y="818" width="708" height="36" fill="#101010"/>
+<text x="114" y="846" class="mono" font-size="28" fill="#FFC53D">CUW</text>
+<text x="212" y="846" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">CURACAO</text>
+<text x="786" y="846" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">02</text>
+<rect x="96" y="858" width="708" height="36" fill="#171717"/>
+<text x="114" y="886" class="mono" font-size="28" fill="#FFC53D">HAI</text>
+<text x="212" y="886" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">HAITI</text>
+<text x="786" y="886" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">03</text>
+<rect x="96" y="898" width="708" height="36" fill="#101010"/>
+<text x="114" y="926" class="mono" font-size="28" fill="#FFC53D">MEX</text>
+<text x="212" y="926" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">MEXICO</text>
+<text x="786" y="926" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">04</text>
+<rect x="96" y="938" width="708" height="36" fill="#171717"/>
+<text x="114" y="966" class="mono" font-size="28" fill="#FFC53D">PAN</text>
+<text x="212" y="966" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">PANAMA</text>
+<text x="786" y="966" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">05</text>
+<rect x="96" y="978" width="708" height="36" fill="#101010"/>
+<text x="114" y="1006" class="mono" font-size="28" fill="#FFC53D">USA</text>
+<text x="212" y="1006" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">UNITED STATES</text>
+<text x="786" y="1006" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">06</text>
+  </g>
+<g id="lane-conmebol">
+    <rect x="896" y="710" width="728" height="396" fill="#FF3D30"/>
+    <rect x="906" y="720" width="708" height="376" fill="#0A0A0A"/>
+    <rect x="906" y="720" width="708" height="56" fill="#FF3D30"/>
+    <text x="924" y="759" class="display" font-size="30" fill="#0A0A0A">CONMEBOL</text>
+    <text x="1596" y="759" class="display" font-size="30" fill="#0A0A0A" text-anchor="end">06</text>
+<rect x="906" y="778" width="708" height="36" fill="#171717"/>
+<text x="924" y="806" class="mono" font-size="28" fill="#FFC53D">ARG</text>
+<text x="1022" y="806" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">ARGENTINA</text>
+<text x="1596" y="806" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">01</text>
+<rect x="906" y="818" width="708" height="36" fill="#101010"/>
+<text x="924" y="846" class="mono" font-size="28" fill="#FFC53D">BRA</text>
+<text x="1022" y="846" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">BRAZIL</text>
+<text x="1596" y="846" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">02</text>
+<rect x="906" y="858" width="708" height="36" fill="#171717"/>
+<text x="924" y="886" class="mono" font-size="28" fill="#FFC53D">COL</text>
+<text x="1022" y="886" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">COLOMBIA</text>
+<text x="1596" y="886" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">03</text>
+<rect x="906" y="898" width="708" height="36" fill="#101010"/>
+<text x="924" y="926" class="mono" font-size="28" fill="#FFC53D">ECU</text>
+<text x="1022" y="926" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">ECUADOR</text>
+<text x="1596" y="926" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">04</text>
+<rect x="906" y="938" width="708" height="36" fill="#171717"/>
+<text x="924" y="966" class="mono" font-size="28" fill="#FFC53D">PAR</text>
+<text x="1022" y="966" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">PARAGUAY</text>
+<text x="1596" y="966" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">05</text>
+<rect x="906" y="978" width="708" height="36" fill="#101010"/>
+<text x="924" y="1006" class="mono" font-size="28" fill="#FFC53D">URU</text>
+<text x="1022" y="1006" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">URUGUAY</text>
+<text x="1596" y="1006" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">06</text>
+  </g>
+<g id="lane-uefa">
+    <rect x="86" y="1110" width="728" height="796" fill="#FFC53D"/>
+    <rect x="96" y="1120" width="708" height="776" fill="#0A0A0A"/>
+    <rect x="96" y="1120" width="708" height="56" fill="#FFC53D"/>
+    <text x="114" y="1159" class="display" font-size="30" fill="#0A0A0A">UEFA</text>
+    <text x="786" y="1159" class="display" font-size="30" fill="#0A0A0A" text-anchor="end">16</text>
+<rect x="96" y="1178" width="708" height="36" fill="#171717"/>
+<text x="114" y="1206" class="mono" font-size="28" fill="#FFC53D">AUT</text>
+<text x="212" y="1206" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">AUSTRIA</text>
+<text x="786" y="1206" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">01</text>
+<rect x="96" y="1218" width="708" height="36" fill="#101010"/>
+<text x="114" y="1246" class="mono" font-size="28" fill="#FFC53D">BEL</text>
+<text x="212" y="1246" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">BELGIUM</text>
+<text x="786" y="1246" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">02</text>
+<rect x="96" y="1258" width="708" height="36" fill="#171717"/>
+<text x="114" y="1286" class="mono" font-size="28" fill="#FFC53D">BIH</text>
+<text x="212" y="1286" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">BOSNIA AND HERZEGOVINA</text>
+<text x="786" y="1286" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">03</text>
+<rect x="96" y="1298" width="708" height="36" fill="#101010"/>
+<text x="114" y="1326" class="mono" font-size="28" fill="#FFC53D">CRO</text>
+<text x="212" y="1326" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">CROATIA</text>
+<text x="786" y="1326" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">04</text>
+<rect x="96" y="1338" width="708" height="36" fill="#171717"/>
+<text x="114" y="1366" class="mono" font-size="28" fill="#FFC53D">CZE</text>
+<text x="212" y="1366" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">CZECHIA</text>
+<text x="786" y="1366" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">05</text>
+<rect x="96" y="1378" width="708" height="36" fill="#101010"/>
+<text x="114" y="1406" class="mono" font-size="28" fill="#FFC53D">ENG</text>
+<text x="212" y="1406" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">ENGLAND</text>
+<text x="786" y="1406" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">06</text>
+<rect x="96" y="1418" width="708" height="36" fill="#171717"/>
+<text x="114" y="1446" class="mono" font-size="28" fill="#FFC53D">FRA</text>
+<text x="212" y="1446" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">FRANCE</text>
+<text x="786" y="1446" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">07</text>
+<rect x="96" y="1458" width="708" height="36" fill="#101010"/>
+<text x="114" y="1486" class="mono" font-size="28" fill="#FFC53D">GER</text>
+<text x="212" y="1486" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">GERMANY</text>
+<text x="786" y="1486" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">08</text>
+<rect x="96" y="1498" width="708" height="36" fill="#171717"/>
+<text x="114" y="1526" class="mono" font-size="28" fill="#FFC53D">NED</text>
+<text x="212" y="1526" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">NETHERLANDS</text>
+<text x="786" y="1526" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">09</text>
+<rect x="96" y="1538" width="708" height="36" fill="#101010"/>
+<text x="114" y="1566" class="mono" font-size="28" fill="#FFC53D">NOR</text>
+<text x="212" y="1566" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">NORWAY</text>
+<text x="786" y="1566" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">10</text>
+<rect x="96" y="1578" width="708" height="36" fill="#171717"/>
+<text x="114" y="1606" class="mono" font-size="28" fill="#FFC53D">POR</text>
+<text x="212" y="1606" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">PORTUGAL</text>
+<text x="786" y="1606" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">11</text>
+<rect x="96" y="1618" width="708" height="36" fill="#101010"/>
+<text x="114" y="1646" class="mono" font-size="28" fill="#FFC53D">SCO</text>
+<text x="212" y="1646" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">SCOTLAND</text>
+<text x="786" y="1646" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">12</text>
+<rect x="96" y="1658" width="708" height="36" fill="#171717"/>
+<text x="114" y="1686" class="mono" font-size="28" fill="#FFC53D">ESP</text>
+<text x="212" y="1686" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">SPAIN</text>
+<text x="786" y="1686" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">13</text>
+<rect x="96" y="1698" width="708" height="36" fill="#101010"/>
+<text x="114" y="1726" class="mono" font-size="28" fill="#FFC53D">SWE</text>
+<text x="212" y="1726" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">SWEDEN</text>
+<text x="786" y="1726" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">14</text>
+<rect x="96" y="1738" width="708" height="36" fill="#171717"/>
+<text x="114" y="1766" class="mono" font-size="28" fill="#FFC53D">SUI</text>
+<text x="212" y="1766" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">SWITZERLAND</text>
+<text x="786" y="1766" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">15</text>
+<rect x="96" y="1778" width="708" height="36" fill="#101010"/>
+<text x="114" y="1806" class="mono" font-size="28" fill="#FFC53D">TUR</text>
+<text x="212" y="1806" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">TURKIYE</text>
+<text x="786" y="1806" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">16</text>
+  </g>
+<g id="lane-caf">
+    <rect x="896" y="1110" width="728" height="556" fill="#FF3D30"/>
+    <rect x="906" y="1120" width="708" height="536" fill="#0A0A0A"/>
+    <rect x="906" y="1120" width="708" height="56" fill="#FF3D30"/>
+    <text x="924" y="1159" class="display" font-size="30" fill="#0A0A0A">CAF</text>
+    <text x="1596" y="1159" class="display" font-size="30" fill="#0A0A0A" text-anchor="end">10</text>
+<rect x="906" y="1178" width="708" height="36" fill="#171717"/>
+<text x="924" y="1206" class="mono" font-size="28" fill="#FFC53D">ALG</text>
+<text x="1022" y="1206" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">ALGERIA</text>
+<text x="1596" y="1206" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">01</text>
+<rect x="906" y="1218" width="708" height="36" fill="#101010"/>
+<text x="924" y="1246" class="mono" font-size="28" fill="#FFC53D">CPV</text>
+<text x="1022" y="1246" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">CABO VERDE</text>
+<text x="1596" y="1246" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">02</text>
+<rect x="906" y="1258" width="708" height="36" fill="#171717"/>
+<text x="924" y="1286" class="mono" font-size="28" fill="#FFC53D">COD</text>
+<text x="1022" y="1286" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">CONGO DR</text>
+<text x="1596" y="1286" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">03</text>
+<rect x="906" y="1298" width="708" height="36" fill="#101010"/>
+<text x="924" y="1326" class="mono" font-size="28" fill="#FFC53D">CIV</text>
+<text x="1022" y="1326" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">COTE D'IVOIRE</text>
+<text x="1596" y="1326" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">04</text>
+<rect x="906" y="1338" width="708" height="36" fill="#171717"/>
+<text x="924" y="1366" class="mono" font-size="28" fill="#FFC53D">EGY</text>
+<text x="1022" y="1366" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">EGYPT</text>
+<text x="1596" y="1366" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">05</text>
+<rect x="906" y="1378" width="708" height="36" fill="#101010"/>
+<text x="924" y="1406" class="mono" font-size="28" fill="#FFC53D">GHA</text>
+<text x="1022" y="1406" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">GHANA</text>
+<text x="1596" y="1406" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">06</text>
+<rect x="906" y="1418" width="708" height="36" fill="#171717"/>
+<text x="924" y="1446" class="mono" font-size="28" fill="#FFC53D">MAR</text>
+<text x="1022" y="1446" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">MOROCCO</text>
+<text x="1596" y="1446" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">07</text>
+<rect x="906" y="1458" width="708" height="36" fill="#101010"/>
+<text x="924" y="1486" class="mono" font-size="28" fill="#FFC53D">SEN</text>
+<text x="1022" y="1486" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">SENEGAL</text>
+<text x="1596" y="1486" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">08</text>
+<rect x="906" y="1498" width="708" height="36" fill="#171717"/>
+<text x="924" y="1526" class="mono" font-size="28" fill="#FFC53D">RSA</text>
+<text x="1022" y="1526" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">SOUTH AFRICA</text>
+<text x="1596" y="1526" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">09</text>
+<rect x="906" y="1538" width="708" height="36" fill="#101010"/>
+<text x="924" y="1566" class="mono" font-size="28" fill="#FFC53D">TUN</text>
+<text x="1022" y="1566" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">TUNISIA</text>
+<text x="1596" y="1566" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">10</text>
+  </g>
+<g id="lane-afc">
+    <rect x="86" y="1930" width="728" height="516" fill="#FFC53D"/>
+    <rect x="96" y="1940" width="708" height="496" fill="#0A0A0A"/>
+    <rect x="96" y="1940" width="708" height="56" fill="#FFC53D"/>
+    <text x="114" y="1979" class="display" font-size="30" fill="#0A0A0A">AFC</text>
+    <text x="786" y="1979" class="display" font-size="30" fill="#0A0A0A" text-anchor="end">09</text>
+<rect x="96" y="1998" width="708" height="36" fill="#171717"/>
+<text x="114" y="2026" class="mono" font-size="28" fill="#FFC53D">AUS</text>
+<text x="212" y="2026" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">AUSTRALIA</text>
+<text x="786" y="2026" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">01</text>
+<rect x="96" y="2038" width="708" height="36" fill="#101010"/>
+<text x="114" y="2066" class="mono" font-size="28" fill="#FFC53D">IRN</text>
+<text x="212" y="2066" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">IR IRAN</text>
+<text x="786" y="2066" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">02</text>
+<rect x="96" y="2078" width="708" height="36" fill="#171717"/>
+<text x="114" y="2106" class="mono" font-size="28" fill="#FFC53D">IRQ</text>
+<text x="212" y="2106" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">IRAQ</text>
+<text x="786" y="2106" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">03</text>
+<rect x="96" y="2118" width="708" height="36" fill="#101010"/>
+<text x="114" y="2146" class="mono" font-size="28" fill="#FFC53D">JPN</text>
+<text x="212" y="2146" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">JAPAN</text>
+<text x="786" y="2146" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">04</text>
+<rect x="96" y="2158" width="708" height="36" fill="#171717"/>
+<text x="114" y="2186" class="mono" font-size="28" fill="#FFC53D">JOR</text>
+<text x="212" y="2186" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">JORDAN</text>
+<text x="786" y="2186" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">05</text>
+<rect x="96" y="2198" width="708" height="36" fill="#101010"/>
+<text x="114" y="2226" class="mono" font-size="28" fill="#FFC53D">KOR</text>
+<text x="212" y="2226" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">KOREA REPUBLIC</text>
+<text x="786" y="2226" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">06</text>
+<rect x="96" y="2238" width="708" height="36" fill="#171717"/>
+<text x="114" y="2266" class="mono" font-size="28" fill="#FFC53D">QAT</text>
+<text x="212" y="2266" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">QATAR</text>
+<text x="786" y="2266" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">07</text>
+<rect x="96" y="2278" width="708" height="36" fill="#101010"/>
+<text x="114" y="2306" class="mono" font-size="28" fill="#FFC53D">KSA</text>
+<text x="212" y="2306" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">SAUDI ARABIA</text>
+<text x="786" y="2306" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">08</text>
+<rect x="96" y="2318" width="708" height="36" fill="#171717"/>
+<text x="114" y="2346" class="mono" font-size="28" fill="#FFC53D">UZB</text>
+<text x="212" y="2346" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">UZBEKISTAN</text>
+<text x="786" y="2346" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">09</text>
+  </g>
+<g id="lane-ofc">
+    <rect x="896" y="1930" width="728" height="196" fill="#FF3D30"/>
+    <rect x="906" y="1940" width="708" height="176" fill="#0A0A0A"/>
+    <rect x="906" y="1940" width="708" height="56" fill="#FF3D30"/>
+    <text x="924" y="1979" class="display" font-size="30" fill="#0A0A0A">OFC</text>
+    <text x="1596" y="1979" class="display" font-size="30" fill="#0A0A0A" text-anchor="end">01</text>
+<rect x="906" y="1998" width="708" height="36" fill="#171717"/>
+<text x="924" y="2026" class="mono" font-size="28" fill="#FFC53D">NZL</text>
+<text x="1022" y="2026" class="display" font-size="23" fill="#FFFFFF" letter-spacing="0.6">NEW ZEALAND</text>
+<text x="1596" y="2026" class="mono" font-size="18" fill="#FFC53D" text-anchor="end">01</text>
+  </g>
+
+  <rect x="76" y="2842" width="1648" height="82" fill="#FFC53D"/>
+  <text x="108" y="2895" class="display" font-size="28" letter-spacing="1.1" fill="#0A0A0A">DATA VERIFIED: 48 / HAITI PRESENT / FIELD RECORDS STILL NEED CONFIRMATION</text>
+  <circle cx="1652" cy="2884" r="28" fill="#B933AD"/>
+<text x="1652" y="2897.44" text-anchor="middle" class="display" font-size="40" fill="#FFFFFF">7</text>
+</svg>
